@@ -1,7 +1,7 @@
 {
  "source": "OpenStreetMap（Overpass API）",
  "license": "© OpenStreetMap contributors，ODbL",
- "fetched": "2026-10-26",
+ "fetched": "2026-11-28",
  "note": "research.json 的 parks 列出的公園：名稱、範圍中心點、所在鄉鎮市",
  "parks": {
   "r10247836": {
@@ -2588,7 +2588,7 @@
    "name": "翁明公園",
    "leisure": "park",
    "lat": 24.2581735,
-   "lng": 120.7265623,
+   "lng": 120.7265759,
    "districts": [
     {
      "level": 7,
