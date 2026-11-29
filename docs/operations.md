@@ -270,8 +270,7 @@ python3 scripts/check_osm_update.py                 # 全部（約 15～30 分�
 python3 scripts/check_osm_update.py --report x.md   # 報告另外存成檔案
 ```
 
-它在暫存資料夾執行 `fetch_osm_city.py`、`fetch_osm_institutions.py`（有 `osm-parks.json` 的縣市再加 `fetch_osm_parks.py`；
-臺北市只有這一項），再重新匯入，repo 不會被改到。報告分兩層：
+它在暫存資料夾執行 `fetch_osm_city.py`、`fetch_osm_institutions.py`（有 `osm-parks.json` 的縣市再加 `fetch_osm_parks.py`），再重新匯入，repo 不會被改到。報告分兩層：
 
 - **原始資料**：遊戲場依 OSM 編號列出新增、刪除，以及名稱、其他標籤、位置、所在公園、行政區的變動；
   進入或離開學校／機關範圍的遊戲場；research.json 用到的公園有沒有變。
@@ -357,7 +356,7 @@ OSM 匯入的遊戲場沒有名稱、也不在有名稱的公園裡時，不會�
    - 附近的 OSM 名稱點一下會填進名稱，依據自動選「OSM 地圖上可見的名稱」；**一定要在地圖上確認後再存**。
    - 快捷鍵：Enter 儲存並到下一筆、E 或 Esc 排除、S 跳過、↑／↓ 換一筆。
    - 依據只能是「OSM 地圖上可見的名稱」「實地確認」「政府公告」；**不可以用 Google 地圖查名稱**。查不到就跳過。
-   - 排除（私人社區、學校或機關內、OSM 標錯、跟官方場地同一處）要選理由，不用填名稱。臺北市的用地編號名稱只能命名。
+   - 排除（私人社區、學校或機關內、OSM 標錯、跟官方場地同一處）要選理由，不用填名稱。臺北市的用地編號名稱只能命名（寫進 `manual-names.tsv`）；臺北市的 OSM 遊戲場寫進 `osm-manual-names.tsv`。
 3. 重新匯入（頁首有各縣市的指令），例如 `python scripts/import_osm_city.py nwt`；桃園是 `import_tycg.py`、臺北是 `import_pkl.py`。
 4. `pnpm seed --city <縣市>` 看結果，提交 `manual-names.tsv` 與重新產生的檔案。
 

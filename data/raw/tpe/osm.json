@@ -1,0 +1,7089 @@
+{
+ "source": "OpenStreetMap（Overpass API）",
+ "license": "© OpenStreetMap contributors，ODbL",
+ "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"TW-TPE\"]->.a;nwr[\"leisure\"=\"playground\"](area.a);out center tags;",
+ "fetched": "2026-11-29",
+ "osm_base": "2026-11-29T10:55:51Z",
+ "sha256": "246a2fa7549c9bce890780bc570c8ca2c580e5408c05630aa2c36bffbd64f0bb",
+ "playgrounds": [
+  {
+   "ref": "n323155964",
+   "lat": 25.0404273,
+   "lng": 121.5018099,
+   "tags": {
+    "leisure": "playground",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n843360298",
+   "lat": 25.0387501,
+   "lng": 121.615848,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 155963951,
+     "name": "九如公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n1715808270",
+   "lat": 25.0795099,
+   "lng": 121.5124077,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n1839397374",
+   "lat": 25.0838358,
+   "lng": 121.5703307,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3607772224,
+     "name": "西湖公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n2142372709",
+   "lat": 25.0393616,
+   "lng": 121.5789718,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 250168823,
+     "name": "林口公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n2307156582",
+   "lat": 25.082805,
+   "lng": 121.5926052,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n2321729253",
+   "lat": 25.1026754,
+   "lng": 121.5215345,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 431549441,
+     "name": "德仁公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n2657121491",
+   "lat": 25.1044129,
+   "lng": 121.5309131,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 861114144,
+     "name": "芝山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n2672489306",
+   "lat": 25.0352906,
+   "lng": 121.5796243,
+   "tags": {
+    "leisure": "playground",
+    "playground": "seesaw"
+   },
+   "parks": [
+    {
+     "area": 261776699,
+     "name": "信義316松隆綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n2673946535",
+   "lat": 25.0352808,
+   "lng": 121.5796591,
+   "tags": {
+    "leisure": "playground",
+    "playground": "seesaw"
+   },
+   "parks": [
+    {
+     "area": 261776699,
+     "name": "信義316松隆綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n2673946536",
+   "lat": 25.0352663,
+   "lng": 121.5796806,
+   "tags": {
+    "leisure": "playground",
+    "playground": "seesaw"
+   },
+   "parks": [
+    {
+     "area": 261776699,
+     "name": "信義316松隆綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n2673946537",
+   "lat": 25.0353295,
+   "lng": 121.5795599,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 261776699,
+     "name": "信義316松隆綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n3232509990",
+   "lat": 25.0737869,
+   "lng": 121.611019,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 317033137,
+     "name": "東湖二號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n3232582361",
+   "lat": 25.0714399,
+   "lng": 121.6120203,
+   "tags": {
+    "leisure": "playground",
+    "name": "單槓"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n3232582362",
+   "lat": 25.0713402,
+   "lng": 121.6120203,
+   "tags": {
+    "leisure": "playground",
+    "name": "盪鞦韆"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n3373092064",
+   "lat": 25.0498605,
+   "lng": 121.5459298,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 347801811,
+     "name": "敦中公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  },
+  {
+   "ref": "n3751062779",
+   "lat": 25.0366235,
+   "lng": 121.6164087,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 371541994,
+     "name": "九如綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n3751062783",
+   "lat": 25.0368113,
+   "lng": 121.616676,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 371541994,
+     "name": "九如綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n3790450722",
+   "lat": 25.0048842,
+   "lng": 121.5358622,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 3604547788,
+     "name": "萬年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n3811441551",
+   "lat": 25.063301,
+   "lng": 121.5298365,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 404387337,
+     "name": "新壽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n3811445883",
+   "lat": 25.1319613,
+   "lng": 121.4977686,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 375469277,
+     "name": "北投3號廣場"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "n3835331461",
+   "lat": 24.9813395,
+   "lng": 121.5669013,
+   "tags": {
+    "leisure": "playground",
+    "name": "兒童溜滑梯"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n4409155123",
+   "lat": 25.0286508,
+   "lng": 121.5034704,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n4520658123",
+   "lat": 25.027312,
+   "lng": 121.5201872,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 198112848,
+     "name": "南昌公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n4520702712",
+   "lat": 25.0265955,
+   "lng": 121.5171328,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 313783025,
+     "name": "螢橋公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n4524864517",
+   "lat": 25.0227716,
+   "lng": 121.5408916,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 198269014,
+     "name": "敦親公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n4568819165",
+   "lat": 25.0782181,
+   "lng": 121.5620009,
+   "tags": {
+    "leisure": "playground",
+    "name": "Childrens' Playarea"
+   },
+   "parks": [
+    {
+     "area": 461391425,
+     "name": "中430公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n4670411298",
+   "lat": 25.0797187,
+   "lng": 121.5779751,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 244114450,
+     "name": "港富公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n4679876809",
+   "lat": 25.0756348,
+   "lng": 121.6123384,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 317033139,
+     "name": "東湖一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n4778140649",
+   "lat": 25.076289,
+   "lng": 121.6124297,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n4834803691",
+   "lat": 25.0219409,
+   "lng": 121.532743,
+   "tags": {
+    "leisure": "playground",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 59858275,
+     "name": "大學公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n4851052322",
+   "lat": 25.0561749,
+   "lng": 121.524531,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n4908692723",
+   "lat": 25.0493001,
+   "lng": 121.5233613,
+   "tags": {
+    "leisure": "playground",
+    "opening_hours": "Tu-Su 13:00-22:00"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5100690502",
+   "lat": 25.0300654,
+   "lng": 121.5054747,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n5108709498",
+   "lat": 24.9900667,
+   "lng": 121.5369401,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 284068952,
+     "name": "萬慶公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5108743093",
+   "lat": 25.0013909,
+   "lng": 121.5366541,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 212768741,
+     "name": "萬和二號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5140443524",
+   "lat": 25.0320891,
+   "lng": 121.5545459,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 363250649,
+     "name": "通化公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n5160288221",
+   "lat": 25.0537958,
+   "lng": 121.5422843,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 311342557,
+     "name": "遼寧公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5189522963",
+   "lat": 25.000602,
+   "lng": 121.568017,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5378179017",
+   "lat": 25.1359671,
+   "lng": 121.4966543,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide",
+    "wheelchair": "yes"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "n5504533384",
+   "lat": 25.0031408,
+   "lng": 121.5363859,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 212768745,
+     "name": "萬和三號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5673966540",
+   "lat": 25.0868812,
+   "lng": 121.5918906,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 556415400,
+     "name": "碧山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n5754234662",
+   "lat": 25.027767,
+   "lng": 121.5040181,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n5754234663",
+   "lat": 25.0277263,
+   "lng": 121.5070959,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n5754234664",
+   "lat": 25.0277014,
+   "lng": 121.506931,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n5817806604",
+   "lat": 25.0585592,
+   "lng": 121.5477438,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 236271552,
+     "name": "民有三號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  },
+  {
+   "ref": "n5920284285",
+   "lat": 25.031108,
+   "lng": 121.5149847,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n6114015235",
+   "lat": 25.0618554,
+   "lng": 121.5148011,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 420989277,
+     "name": "德鄰公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n6153515435",
+   "lat": 25.0387367,
+   "lng": 121.5026645,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 232674053,
+     "name": "老松公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n6153518185",
+   "lat": 25.0347463,
+   "lng": 121.5020579,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 197316117,
+     "name": "臺北好好看"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n6339608119",
+   "lat": 24.9899119,
+   "lng": 121.5530717,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n6339608120",
+   "lat": 24.9896888,
+   "lng": 121.5539129,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n6375814388",
+   "lat": 25.0878361,
+   "lng": 121.5736077,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556426520,
+     "name": "港華一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n6401808753",
+   "lat": 25.0204744,
+   "lng": 121.5367958,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground:horizontal_bar": "yes"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n6499848163",
+   "lat": 25.0578981,
+   "lng": 121.5130679,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 333290667,
+     "name": "歸綏戲曲公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n6579380107",
+   "lat": 25.0315721,
+   "lng": 121.5297649,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 55259184,
+     "name": "永康公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n6579380114",
+   "lat": 25.0654653,
+   "lng": 121.5128421,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 421051614,
+     "name": "景化公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n6720843992",
+   "lat": 25.0225022,
+   "lng": 121.5272062,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 229733673,
+     "name": "古莊公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n6924514568",
+   "lat": 25.0373815,
+   "lng": 121.5210034,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n7062355637",
+   "lat": 25.0271349,
+   "lng": 121.5203065,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 198112848,
+     "name": "南昌公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n7071606829",
+   "lat": 25.0349088,
+   "lng": 121.5287827,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 360364153,
+     "name": "信愛公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n7081477577",
+   "lat": 25.0477296,
+   "lng": 121.5262437,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3605286459,
+     "name": "華山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n7090080380",
+   "lat": 25.0589593,
+   "lng": 121.5102819,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259084320,
+     "name": "大稻埕公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n7276847541",
+   "lat": 25.1011485,
+   "lng": 121.5366928,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 673856795,
+     "name": "至誠公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n7284500387",
+   "lat": 25.0857398,
+   "lng": 121.5203306,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259080206,
+     "name": "前港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n7345661821",
+   "lat": 25.0518138,
+   "lng": 121.5902428,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide;climbingwall"
+   },
+   "parks": [
+    {
+     "area": 590528773,
+     "name": "新新公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n7366227489",
+   "lat": 25.0801313,
+   "lng": 121.5510411,
+   "tags": {
+    "internet_access": "wlan",
+    "leisure": "playground",
+    "opening_hours": "Mo-Fr 13:00-22:00; Sa-Su 10:00-22:00"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n7454229710",
+   "lat": 25.1116069,
+   "lng": 121.5246811,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "n7454229716",
+   "lat": 25.11431,
+   "lng": 121.5255804,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 371495952,
+     "name": "天壽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n7798236182",
+   "lat": 25.0323572,
+   "lng": 121.5669762,
+   "tags": {
+    "addr:city": "台北市",
+    "addr:country": "TW",
+    "addr:district": "信義區",
+    "addr:floor": "B1",
+    "addr:full": "110台北市信義區信義路五段106號B1",
+    "addr:housenumber": "106",
+    "addr:postcode": "110",
+    "addr:street": "信義路五段",
+    "amenity": "restaurant",
+    "leisure": "playground",
+    "name": "樂幼屋親子派對歡樂園"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "n7950983406",
+   "lat": 25.0978037,
+   "lng": 121.524601,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n7984710044",
+   "lat": 25.0668934,
+   "lng": 121.6114292,
+   "tags": {
+    "leisure": "playground",
+    "name": "防空洞",
+    "playground:theme": "生存遊戲，漆彈場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n8000566990",
+   "lat": 25.0702327,
+   "lng": 121.5297303,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606710337,
+     "name": "新生公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n8874949677",
+   "lat": 25.1085127,
+   "lng": 121.5695049,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n8916363584",
+   "lat": 25.0639819,
+   "lng": 121.5190311,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n9538863686",
+   "lat": 25.0465894,
+   "lng": 121.5875025,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 343890114,
+     "name": "成德綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n9540141000",
+   "lat": 25.0471229,
+   "lng": 121.5880514,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n9652216797",
+   "lat": 25.0442969,
+   "lng": 121.5171512,
+   "tags": {
+    "leisure": "playground",
+    "name": "臺大醫院附設幼兒園遊樂場",
+    "operator": "臺大醫院附設幼兒園"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "n10536488925",
+   "lat": 25.0518713,
+   "lng": 121.5903597,
+   "tags": {
+    "leisure": "playground",
+    "playground": "rope_traverse"
+   },
+   "parks": [
+    {
+     "area": 590528773,
+     "name": "新新公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n10864793285",
+   "lat": 25.1095301,
+   "lng": 121.5228424,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "n10870679773",
+   "lat": 25.0789586,
+   "lng": 121.5827863,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556427798,
+     "name": "文德一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n11183243034",
+   "lat": 25.0736029,
+   "lng": 121.5190291,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "n11311415382",
+   "lat": 25.0477705,
+   "lng": 121.5259732,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3605286459,
+     "name": "華山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "n11390087774",
+   "lat": 25.0239805,
+   "lng": 121.5070202,
+   "tags": {
+    "leisure": "playground",
+    "name": "萬華親子館"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n11399754226",
+   "lat": 25.0999363,
+   "lng": 121.4992241,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "n12235762035",
+   "lat": 25.0235554,
+   "lng": 121.5427292,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 55227272,
+     "name": "和平公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n12458560821",
+   "lat": 24.99675,
+   "lng": 121.5782516,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "n12843352793",
+   "lat": 25.0131603,
+   "lng": 121.4977518,
+   "tags": {
+    "leisure": "playground",
+    "material": "wood",
+    "playground": "swing"
+   },
+   "parks": [
+    {
+     "area": 349570054,
+     "name": "華中河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "n12856800960",
+   "lat": 25.0403188,
+   "lng": 121.546783,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 239206120,
+     "name": "敦仁公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n12856857214",
+   "lat": 25.0403187,
+   "lng": 121.5467829,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 239206120,
+     "name": "敦仁公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "n13316187168",
+   "lat": 25.0517286,
+   "lng": 121.5904496,
+   "tags": {
+    "leisure": "playground",
+    "playground": "zipwire"
+   },
+   "parks": [
+    {
+     "area": 590528773,
+     "name": "新新公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n13316187169",
+   "lat": 25.0517991,
+   "lng": 121.590011,
+   "tags": {
+    "leisure": "playground",
+    "playground": "stepping_stone"
+   },
+   "parks": [
+    {
+     "area": 590528773,
+     "name": "新新公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n13763624801",
+   "lat": 25.061925,
+   "lng": 121.5924396,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606812039,
+     "name": "石潭公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "n14091669073",
+   "lat": 25.059001,
+   "lng": 121.6175873,
+   "tags": {
+    "indoor": "yes",
+    "leisure": "playground",
+    "name": "KidZania",
+    "wikidata": "Q866049",
+    "wikipedia": "zh:KidZania"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "n14293178217",
+   "lat": 25.1101051,
+   "lng": 121.5289644,
+   "tags": {
+    "leisure": "playground",
+    "playground": "balancebeam"
+   },
+   "parks": [
+    {
+     "area": 250475197,
+     "name": "蘭雅一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "r14023603",
+   "lat": 25.0400431,
+   "lng": 121.5150742,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "type": "multipolygon"
+   },
+   "parks": [
+    {
+     "area": 3604638980,
+     "name": "二二八和平公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "r16771219",
+   "lat": 25.0323495,
+   "lng": 121.5363363,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊戲區",
+    "playground": "exercise",
+    "type": "multipolygon"
+   },
+   "parks": [
+    {
+     "area": 1227733215,
+     "name": "大安森林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "r16771220",
+   "lat": 25.032592,
+   "lng": 121.5363077,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "沙坑",
+    "playground": "sandpit",
+    "type": "multipolygon"
+   },
+   "parks": [
+    {
+     "area": 1227733215,
+     "name": "大安森林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "r16789478",
+   "lat": 25.0219879,
+   "lng": 121.5040978,
+   "tags": {
+    "historic": "ruins",
+    "leisure": "playground",
+    "name": "十項體能縮小訓練場",
+    "type": "multipolygon"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "r17935100",
+   "lat": 25.0465492,
+   "lng": 121.5270257,
+   "tags": {
+    "leisure": "playground",
+    "name": "中央藝文公園共融遊戲場",
+    "opening_hours": "24/7",
+    "type": "multipolygon",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 106335624,
+     "name": "中央藝文公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w75965474",
+   "lat": 25.0573326,
+   "lng": 121.5984613,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 72663689,
+     "name": "東陽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w172956842",
+   "lat": 25.085084,
+   "lng": 121.568216,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 208647656,
+     "name": "仙樹公園綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w202941690",
+   "lat": 25.0428801,
+   "lng": 121.5908477,
+   "tags": {
+    "leisure": "playground",
+    "name": "磚製棋盤"
+   },
+   "parks": [
+    {
+     "area": 3605117861,
+     "name": "南港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w202941692",
+   "lat": 25.0419215,
+   "lng": 121.5910364,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3605117861,
+     "name": "南港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w202941693",
+   "lat": 25.0416357,
+   "lng": 121.5911798,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3605117861,
+     "name": "南港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w202944054",
+   "lat": 25.0440989,
+   "lng": 121.591428,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3605117861,
+     "name": "南港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w229855268",
+   "lat": 25.0231579,
+   "lng": 121.5282804,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes",
+    "wheelchair:description": "公園內地形平坦，適合輪椅行動，但是人行道與馬路交界處僅斑馬線旁有坡道，可供輪椅行動。"
+   },
+   "parks": [
+    {
+     "area": 3608340281,
+     "name": "師大公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w232663989",
+   "lat": 25.0273927,
+   "lng": 121.5463226,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w236376070",
+   "lat": 25.0822813,
+   "lng": 121.5858284,
+   "tags": {
+    "leisure": "playground",
+    "name": "遊憩區"
+   },
+   "parks": [
+    {
+     "area": 314211284,
+     "name": "碧湖公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w254990764",
+   "lat": 25.0348994,
+   "lng": 121.4887013,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 349570058,
+     "name": "雙園河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w281750441",
+   "lat": 25.0294461,
+   "lng": 121.5589048,
+   "tags": {
+    "leisure": "playground",
+    "name": "沙坑"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w286923741",
+   "lat": 25.0686066,
+   "lng": 121.5741852,
+   "tags": {
+    "layer": "2",
+    "leisure": "playground",
+    "location": "roof",
+    "name": "玩沙區",
+    "playground": "sandpit"
+   },
+   "parks": [
+    {
+     "area": 221636307,
+     "name": "內湖運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w311163148",
+   "lat": 25.0349227,
+   "lng": 121.4946487,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w311294174",
+   "lat": 25.0341778,
+   "lng": 121.492552,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 311294173,
+     "name": "華江八號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w312124638",
+   "lat": 25.0424584,
+   "lng": 121.5409759,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606940055,
+     "name": "誠安公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w312128080",
+   "lat": 25.0423153,
+   "lng": 121.5429168,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262398494,
+     "name": "大安公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w313772216",
+   "lat": 25.02836,
+   "lng": 121.5110468,
+   "tags": {
+    "building": "yes",
+    "leisure": "playground",
+    "name": "131親子館"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w317031295",
+   "lat": 25.0717818,
+   "lng": 121.6112197,
+   "tags": {
+    "leisure": "playground",
+    "name": "多功能遊樂區"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w325015197",
+   "lat": 24.9893997,
+   "lng": 121.5401753,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w326294631",
+   "lat": 25.0687068,
+   "lng": 121.5743083,
+   "tags": {
+    "layer": "2",
+    "leisure": "playground",
+    "location": "roof",
+    "name": "兒童遊樂區"
+   },
+   "parks": [
+    {
+     "area": 221636307,
+     "name": "內湖運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w330714676",
+   "lat": 25.026053,
+   "lng": 121.5412812,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 303274379,
+     "name": "龍生公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w353782065",
+   "lat": 24.9959516,
+   "lng": 121.5356055,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 301926727,
+     "name": "景美河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w362219115",
+   "lat": 25.0625892,
+   "lng": 121.6038654,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 350096445,
+     "name": "葫蘆洲運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w366392946",
+   "lat": 25.128374,
+   "lng": 121.5036973,
+   "tags": {
+    "leisure": "playground",
+    "name": "兒童遊憩廣場",
+    "name:en": "Children's Playground",
+    "name:zh": "兒童遊憩廣場"
+   },
+   "parks": [
+    {
+     "area": 366347688,
+     "name": "奇岩一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w371541998",
+   "lat": 25.0466588,
+   "lng": 121.6131649,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 83228948,
+     "name": "中研公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w375180612",
+   "lat": 25.104763,
+   "lng": 121.5199205,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w375788733",
+   "lat": 25.1337525,
+   "lng": 121.5309663,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w375985523",
+   "lat": 25.1361823,
+   "lng": 121.50156,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 600941751,
+     "name": "七虎公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w376032068",
+   "lat": 25.1394634,
+   "lng": 121.4988134,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w389489558",
+   "lat": 25.1200852,
+   "lng": 121.5339494,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊樂區"
+   },
+   "parks": [
+    {
+     "area": 258626708,
+     "name": "天和公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w391405556",
+   "lat": 25.0822642,
+   "lng": 121.5450283,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 183430710,
+     "name": "培英公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w396908993",
+   "lat": 25.0318907,
+   "lng": 121.5775487,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 218489810,
+     "name": "永春崗公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w397024153",
+   "lat": 24.9938043,
+   "lng": 121.5508956,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w401957180",
+   "lat": 24.9923033,
+   "lng": 121.5427729,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground": "yes"
+   },
+   "parks": [
+    {
+     "area": 207471181,
+     "name": "景行公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w419663447",
+   "lat": 24.9956388,
+   "lng": 121.5431984,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 55022611,
+     "name": "景華公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w426065310",
+   "lat": 25.0277926,
+   "lng": 121.5039919,
+   "tags": {
+    "building": "yes",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w426076975",
+   "lat": 25.0273238,
+   "lng": 121.5032324,
+   "tags": {
+    "building": "yes",
+    "leisure": "playground",
+    "name": "新和首璽兒童遊樂場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w426568916",
+   "lat": 25.019077,
+   "lng": 121.5272973,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w456206438",
+   "lat": 25.0857598,
+   "lng": 121.5377773,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606743621,
+     "name": "力行3號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w497972875",
+   "lat": 24.9811208,
+   "lng": 121.5668657,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w524270709",
+   "lat": 25.1073142,
+   "lng": 121.565418,
+   "tags": {
+    "leisure": "playground",
+    "name": "高年級遊戲場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w524270722",
+   "lat": 25.1069076,
+   "lng": 121.5648087,
+   "tags": {
+    "leisure": "playground",
+    "name": "城堡區"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w524271330",
+   "lat": 25.1064861,
+   "lng": 121.564593,
+   "tags": {
+    "leisure": "playground",
+    "name": "幼稚園遊戲區"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w524332538",
+   "lat": 25.1094219,
+   "lng": 121.5535722,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w527496757",
+   "lat": 25.0638442,
+   "lng": 121.5385844,
+   "tags": {
+    "leisure": "playground",
+    "name": "兒童遊戲區"
+   },
+   "parks": [
+    {
+     "area": 134900817,
+     "name": "榮星花園公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w529287632",
+   "lat": 25.0974548,
+   "lng": 121.5182305,
+   "tags": {
+    "leisure": "playground",
+    "name": "數理主題區"
+   },
+   "parks": [
+    {
+     "area": 168955498,
+     "name": "美崙公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w529298429",
+   "lat": 25.0970934,
+   "lng": 121.5160417,
+   "tags": {
+    "leisure": "playground",
+    "name": "飛天神奇號",
+    "name:en": "Crazy Bus",
+    "name:zh": "飛天神奇號"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w529298436",
+   "lat": 25.0975935,
+   "lng": 121.5157421,
+   "tags": {
+    "leisure": "playground",
+    "name": "尋寶船",
+    "name:en": "Swing Ship",
+    "name:zh": "尋寶船"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w529298447",
+   "lat": 25.0966428,
+   "lng": 121.5144237,
+   "tags": {
+    "leisure": "playground",
+    "name": "幸福踫踫車",
+    "name:en": "Bumper Cars",
+    "name:zh": "幸福踫踫車"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w532828217",
+   "lat": 25.0936852,
+   "lng": 121.5245925,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w532828218",
+   "lat": 25.0934877,
+   "lng": 121.5238358,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w532828219",
+   "lat": 25.0933099,
+   "lng": 121.5238265,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w535367381",
+   "lat": 25.0007104,
+   "lng": 121.5670397,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w535367384",
+   "lat": 25.0011536,
+   "lng": 121.5685003,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 617827761,
+     "name": "萬芳四號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w536308771",
+   "lat": 24.9879606,
+   "lng": 121.5503212,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w541716939",
+   "lat": 25.083667,
+   "lng": 121.5216145,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611725157,
+     "name": "華齡公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w543889115",
+   "lat": 24.9829413,
+   "lng": 121.55767,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w565106273",
+   "lat": 25.0688709,
+   "lng": 121.5239433,
+   "tags": {
+    "leisure": "playground",
+    "max_age": "99",
+    "min_age": "2",
+    "name": "舞蝶共融遊戲場",
+    "name:en": "EXPO Hall Playground",
+    "name:zh": "舞蝶共融遊戲場",
+    "operator": "台北市政府"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w606065891",
+   "lat": 25.0781627,
+   "lng": 121.5736434,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 547805172,
+     "name": "大港墘公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w617827983",
+   "lat": 25.0277707,
+   "lng": 121.5458465,
+   "tags": {
+    "leisure": "playground",
+    "name": "兒童遊樂場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w618387943",
+   "lat": 25.0262028,
+   "lng": 121.5459175,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊樂場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w618387944",
+   "lat": 25.0270701,
+   "lng": 121.5447673,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊樂場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w627260667",
+   "lat": 25.1234175,
+   "lng": 121.5261177,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 375776576,
+     "name": "櫻花崗公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w658046465",
+   "lat": 25.0851851,
+   "lng": 121.5464354,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w671617012",
+   "lat": 25.0023446,
+   "lng": 121.5441543,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊樂區"
+   },
+   "parks": [
+    {
+     "area": 3611053035,
+     "name": "景美運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w694637344",
+   "lat": 25.1159287,
+   "lng": 121.5122549,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w703946049",
+   "lat": 25.0008696,
+   "lng": 121.5419225,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 212768739,
+     "name": "萬有二號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w705365216",
+   "lat": 25.054142,
+   "lng": 121.607255,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 73567632,
+     "name": "南興公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w723697461",
+   "lat": 25.0742964,
+   "lng": 121.5169514,
+   "tags": {
+    "leisure": "playground",
+    "name": "幼兒園遊戲中庭"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "w756268869",
+   "lat": 25.0424012,
+   "lng": 121.545829,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606247864,
+     "name": "瑠公公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w757321059",
+   "lat": 25.0046187,
+   "lng": 121.5493399,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757321160",
+   "lat": 25.0059298,
+   "lng": 121.5506577,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611791971,
+     "name": "興旺公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757351734",
+   "lat": 25.0013547,
+   "lng": 121.5516597,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757351763",
+   "lat": 25.0018814,
+   "lng": 121.5510967,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757351764",
+   "lat": 25.0027494,
+   "lng": 121.5516482,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757351771",
+   "lat": 25.0066419,
+   "lng": 121.5491441,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w757511745",
+   "lat": 25.0022286,
+   "lng": 121.55261,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w758635818",
+   "lat": 25.0003294,
+   "lng": 121.5518325,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 54768343,
+     "name": "興隆公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w758635822",
+   "lat": 25.0005207,
+   "lng": 121.5511748,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 54768343,
+     "name": "興隆公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w758635828",
+   "lat": 25.0053989,
+   "lng": 121.5477074,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w758687716",
+   "lat": 24.9979596,
+   "lng": 121.5496429,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 55567838,
+     "name": "仙岩公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w758687718",
+   "lat": 24.9977803,
+   "lng": 121.5495677,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 55567838,
+     "name": "仙岩公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096821",
+   "lat": 25.00029,
+   "lng": 121.5474135,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 222081021,
+     "name": "興豐公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096822",
+   "lat": 25.0000368,
+   "lng": 121.5476147,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 222081021,
+     "name": "興豐公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096826",
+   "lat": 25.0003522,
+   "lng": 121.5451617,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 361260575,
+     "name": "景豐公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096830",
+   "lat": 25.0033488,
+   "lng": 121.5396645,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096831",
+   "lat": 25.0034188,
+   "lng": 121.539236,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096832",
+   "lat": 25.003585,
+   "lng": 121.5389697,
+   "tags": {
+    "access": "customers",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096834",
+   "lat": 25.0050752,
+   "lng": 121.5410768,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 322668124,
+     "name": "萬盛公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096840",
+   "lat": 25.004441,
+   "lng": 121.5411052,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096903",
+   "lat": 25.0049845,
+   "lng": 121.5558784,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 423746100,
+     "name": "興泰公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096904",
+   "lat": 25.0052381,
+   "lng": 121.5552574,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 423746100,
+     "name": "興泰公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096905",
+   "lat": 25.0053172,
+   "lng": 121.5554566,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 423746100,
+     "name": "興泰公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096906",
+   "lat": 25.0053282,
+   "lng": 121.5552053,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 423746100,
+     "name": "興泰公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759096915",
+   "lat": 25.0026126,
+   "lng": 121.5478835,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759151871",
+   "lat": 24.9971626,
+   "lng": 121.5458571,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 249754979,
+     "name": "興福公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w759151872",
+   "lat": 24.9971677,
+   "lng": 121.5461107,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 249754979,
+     "name": "興福公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w768813123",
+   "lat": 25.0113386,
+   "lng": 121.527941,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 302249040,
+     "name": "公館水岸廣場"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w777894202",
+   "lat": 25.0965906,
+   "lng": 121.5307784,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3603477237,
+     "name": "志成公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w777894243",
+   "lat": 25.0960813,
+   "lng": 121.5322446,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w777894244",
+   "lat": 25.095936,
+   "lng": 121.5321069,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w779317703",
+   "lat": 25.1010416,
+   "lng": 121.531221,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259901807,
+     "name": "名山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w779317751",
+   "lat": 25.0995755,
+   "lng": 121.5344374,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 220327857,
+     "name": "福志公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w780097351",
+   "lat": 25.0959725,
+   "lng": 121.5222546,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 377457783,
+     "name": "華聲公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w780145013",
+   "lat": 25.0896769,
+   "lng": 121.5221753,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 377457828,
+     "name": "承德公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w780145028",
+   "lat": 25.0863437,
+   "lng": 121.5208226,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259080206,
+     "name": "前港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w782588179",
+   "lat": 25.0168066,
+   "lng": 121.552396,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3604820141,
+     "name": "福州山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w783086441",
+   "lat": 25.1024678,
+   "lng": 121.5298434,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 861114144,
+     "name": "芝山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w783920080",
+   "lat": 25.0973529,
+   "lng": 121.5182148,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 168955498,
+     "name": "美崙公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w783920088",
+   "lat": 25.0968091,
+   "lng": 121.51795,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 168955498,
+     "name": "美崙公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w787144084",
+   "lat": 25.1037285,
+   "lng": 121.526077,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 250475186,
+     "name": "忠誠公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w787951550",
+   "lat": 25.0881513,
+   "lng": 121.5189154,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 458218182,
+     "name": "福中公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027262",
+   "lat": 25.1110255,
+   "lng": 121.5251737,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259856104,
+     "name": "蘭興公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027275",
+   "lat": 25.1107824,
+   "lng": 121.5237963,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027284",
+   "lat": 25.1167499,
+   "lng": 121.5246824,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 371495952,
+     "name": "天壽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027291",
+   "lat": 25.1219377,
+   "lng": 121.5251284,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027300",
+   "lat": 25.1072688,
+   "lng": 121.5209923,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 375180592,
+     "name": "明德綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027302",
+   "lat": 25.1072065,
+   "lng": 121.5217198,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 572764804,
+     "name": "克強公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w797027310",
+   "lat": 25.1056959,
+   "lng": 121.5211101,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 797027311,
+     "name": "磺溪公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w810135152",
+   "lat": 25.0302738,
+   "lng": 121.5701174,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "wheelchair": "limited"
+   },
+   "parks": [
+    {
+     "area": 27244215,
+     "name": "象山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w810136496",
+   "lat": 25.1059963,
+   "lng": 121.5289801,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 810136497,
+     "name": "士林89號綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w824499550",
+   "lat": 24.9946373,
+   "lng": 121.561064,
+   "tags": {
+    "access": "private",
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w839459463",
+   "lat": 24.9882127,
+   "lng": 121.5646229,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "surface": "rubber"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w844001037",
+   "lat": 24.9939843,
+   "lng": 121.5614635,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w852670782",
+   "lat": 25.0545205,
+   "lng": 121.5190884,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "共融式兒童遊戲場",
+    "opening_hours": "24/7",
+    "playground:theme": "playground"
+   },
+   "parks": [
+    {
+     "area": 247163508,
+     "name": "建成公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "w855924391",
+   "lat": 25.0829208,
+   "lng": 121.5203311,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611725157,
+     "name": "華齡公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w857811369",
+   "lat": 25.0931809,
+   "lng": 121.5143537,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 549570619,
+     "name": "後港公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w863482747",
+   "lat": 25.0745809,
+   "lng": 121.5362807,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611791159,
+     "name": "大佳河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w863535558",
+   "lat": 25.0745545,
+   "lng": 121.5353017,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "共融式遊樂場"
+   },
+   "parks": [
+    {
+     "area": 3611791159,
+     "name": "大佳河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w864202272",
+   "lat": 25.0745613,
+   "lng": 121.534588,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "滑梯區",
+    "playground:theme": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611791159,
+     "name": "大佳河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w864202274",
+   "lat": 25.0747819,
+   "lng": 121.5349513,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "鞦韆區",
+    "playground:theme": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611791159,
+     "name": "大佳河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w864625523",
+   "lat": 25.0750425,
+   "lng": 121.5368018,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3611791159,
+     "name": "大佳河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w870444976",
+   "lat": 25.0749924,
+   "lng": 121.51084,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 201280870,
+     "name": "迪化休閒運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "w870444977",
+   "lat": 25.075284,
+   "lng": 121.5109797,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 201280870,
+     "name": "迪化休閒運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "w886937922",
+   "lat": 25.1371589,
+   "lng": 121.5080909,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 368398134,
+     "name": "北投兒童樂園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w984120452",
+   "lat": 25.0231739,
+   "lng": 121.5150184,
+   "tags": {
+    "leisure": "playground",
+    "name": "哈囉公園",
+    "playground:theme": "adventure",
+    "surface": "concrete"
+   },
+   "parks": [
+    {
+     "area": 349570046,
+     "name": "中正河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w991412291",
+   "lat": 25.0956751,
+   "lng": 121.5298212,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 259080204,
+     "name": "福林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w991412292",
+   "lat": 25.0957239,
+   "lng": 121.5299963,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "playground": "swing"
+   },
+   "parks": [
+    {
+     "area": 259080204,
+     "name": "福林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1017345561",
+   "lat": 25.041512,
+   "lng": 121.4999566,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 272080099,
+     "name": "長沙公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1034201106",
+   "lat": 24.9812953,
+   "lng": 121.567591,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1036552605",
+   "lat": 24.9812137,
+   "lng": 121.5670889,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1036552606",
+   "lat": 24.9812976,
+   "lng": 121.5663004,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1036552607",
+   "lat": 24.9814566,
+   "lng": 121.5658141,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1036552608",
+   "lat": 24.981368,
+   "lng": 121.5660659,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1039534193",
+   "lat": 24.9851532,
+   "lng": 121.5449489,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 359992450,
+     "name": "木柵河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1041888945",
+   "lat": 24.99353,
+   "lng": 121.5377477,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 284068952,
+     "name": "萬慶公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1050624587",
+   "lat": 25.040151,
+   "lng": 121.5143939,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "兒童遊戲場",
+    "name:zh": "兒童遊戲場",
+    "name:zh-Hans": "儿童游戏场",
+    "name:zh-Hant": "兒童遊戲場"
+   },
+   "parks": [
+    {
+     "area": 3604638980,
+     "name": "二二八和平公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w1051271067",
+   "lat": 25.004271,
+   "lng": 121.5480472,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "趣探險之丘",
+    "name:en": "Adventure Hill",
+    "name:zh": "趣探險之丘",
+    "name:zh-Hant": "趣探險之丘",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "surface": "artificial_turf"
+   },
+   "parks": [
+    {
+     "area": 3610424055,
+     "name": "文山森林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1065109171",
+   "lat": 24.9808744,
+   "lng": 121.5539974,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 380192415,
+     "name": "樟興公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1065754175",
+   "lat": 25.0802184,
+   "lng": 121.5809359,
+   "tags": {
+    "leisure": "playground",
+    "name": "內湖國小附幼遊戲場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1065754176",
+   "lat": 25.0797684,
+   "lng": 121.5811476,
+   "tags": {
+    "leisure": "playground",
+    "name": "內湖國小遊戲場"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1076843338",
+   "lat": 25.0560502,
+   "lng": 121.5799741,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556426486,
+     "name": "週美綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1076843355",
+   "lat": 25.055521,
+   "lng": 121.5789907,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556426487,
+     "name": "週美綠地"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1076843361",
+   "lat": 25.0532865,
+   "lng": 121.5754547,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556426489,
+     "name": "行善公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1076843362",
+   "lat": 25.0533827,
+   "lng": 121.5756736,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 556426489,
+     "name": "行善公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1085334188",
+   "lat": 25.0615991,
+   "lng": 121.5864399,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 359921414,
+     "name": "明美公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802681",
+   "lat": 25.0001912,
+   "lng": 121.5506875,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 54768343,
+     "name": "興隆公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802687",
+   "lat": 25.0019275,
+   "lng": 121.5524658,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802689",
+   "lat": 25.0021376,
+   "lng": 121.5544535,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802697",
+   "lat": 25.0027117,
+   "lng": 121.5562073,
+   "tags": {
+    "leisure": "playground",
+    "surface": "woodchips"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802698",
+   "lat": 25.0029044,
+   "lng": 121.556302,
+   "tags": {
+    "leisure": "playground",
+    "surface": "woodchips"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802702",
+   "lat": 25.002883,
+   "lng": 121.5569009,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802703",
+   "lat": 25.0029591,
+   "lng": 121.5568444,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802706",
+   "lat": 25.0023442,
+   "lng": 121.5567351,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802707",
+   "lat": 25.002631,
+   "lng": 121.5568224,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1106802708",
+   "lat": 25.002716,
+   "lng": 121.5566145,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3610279463,
+     "name": "辛亥生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1118842776",
+   "lat": 25.0761021,
+   "lng": 121.5563638,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 385941046,
+     "name": "美堤河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1119178328",
+   "lat": 24.999553,
+   "lng": 121.5427395,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "surface": "rubbercrumb"
+   },
+   "parks": [
+    {
+     "area": 3607339811,
+     "name": "萬有一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1126817043",
+   "lat": 24.9879131,
+   "lng": 121.547323,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3615426270,
+     "name": "試院公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1128374653",
+   "lat": 25.0529897,
+   "lng": 121.5465843,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 155815990,
+     "name": "慶城公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1128374657",
+   "lat": 25.0530978,
+   "lng": 121.546148,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 155815990,
+     "name": "慶城公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1134225272",
+   "lat": 25.1142783,
+   "lng": 121.5141969,
+   "tags": {
+    "leisure": "playground",
+    "name": "榮光公園遊樂場",
+    "name:en": "Rongguang park playground",
+    "name:zh": "榮光公園遊樂場"
+   },
+   "parks": [
+    {
+     "area": 375299581,
+     "name": "榮光公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1134414807",
+   "lat": 25.1201183,
+   "lng": 121.5253302,
+   "tags": {
+    "leisure": "playground",
+    "surface": "sand"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1150084515",
+   "lat": 25.0996981,
+   "lng": 121.4987773,
+   "tags": {
+    "fixme": "resurvey",
+    "leisure": "playground",
+    "name": "端陽公園"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1158421199",
+   "lat": 25.1088157,
+   "lng": 121.5124982,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 1158421218,
+     "name": "福星公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1158421200",
+   "lat": 25.1085783,
+   "lng": 121.5124315,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 1158421218,
+     "name": "福星公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1158421201",
+   "lat": 25.1087762,
+   "lng": 121.5121546,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 1158421218,
+     "name": "福星公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1167509531",
+   "lat": 25.0270624,
+   "lng": 121.5615203,
+   "tags": {
+    "access": "yes",
+    "area": "yes",
+    "leisure": "playground",
+    "surface": "grass"
+   },
+   "parks": [
+    {
+     "area": 234587009,
+     "name": "景勤一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1169211051",
+   "lat": 25.0216046,
+   "lng": 121.5521055,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 304152729,
+     "name": "嘉興公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1169516646",
+   "lat": 25.0775054,
+   "lng": 121.5857279,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3609494997,
+     "name": "紫陽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1169516650",
+   "lat": 25.0778287,
+   "lng": 121.5850403,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3609494997,
+     "name": "紫陽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1176878061",
+   "lat": 25.1000127,
+   "lng": 121.5063019,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 910296940,
+     "name": "洲美公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178594134",
+   "lat": 25.077547,
+   "lng": 121.5794021,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 1168979636,
+     "name": "瑞陽公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178596113",
+   "lat": 25.0702234,
+   "lng": 121.5788642,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 244115936,
+     "name": "瑞光公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178596749",
+   "lat": 25.0809252,
+   "lng": 121.576579,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 244114770,
+     "name": "港墘公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178596750",
+   "lat": 25.0827441,
+   "lng": 121.575181,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3607236152,
+     "name": "港都公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178596751",
+   "lat": 25.0842902,
+   "lng": 121.5747305,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 173109102,
+     "name": "港華六號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1178720726",
+   "lat": 25.0781131,
+   "lng": 121.5738546,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 547805172,
+     "name": "大港墘公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1179644994",
+   "lat": 24.9889875,
+   "lng": 121.5503462,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 3615951562,
+     "name": "華興公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228973698",
+   "lat": 25.0236078,
+   "lng": 121.5030049,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228973699",
+   "lat": 25.0234962,
+   "lng": 121.5029785,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228979880",
+   "lat": 25.0257148,
+   "lng": 121.5062515,
+   "tags": {
+    "leisure": "playground",
+    "name": "沙坑"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228979886",
+   "lat": 25.0256666,
+   "lng": 121.5064854,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228990126",
+   "lat": 25.0206225,
+   "lng": 121.5039925,
+   "tags": {
+    "leisure": "playground",
+    "name": "溜滑梯",
+    "name:zh": "溜滑梯",
+    "name:zh-Hans": "溜滑梯",
+    "name:zh-Hant": "溜滑梯"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228990135",
+   "lat": 25.0207492,
+   "lng": 121.5034309,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228990136",
+   "lat": 25.0210818,
+   "lng": 121.5030146,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1228990137",
+   "lat": 25.0213875,
+   "lng": 121.5030082,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 262721113,
+     "name": "青年公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1229274657",
+   "lat": 25.1298128,
+   "lng": 121.4716504,
+   "tags": {
+    "leisure": "playground",
+    "name": "捷運線形公園(一德里)"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1229723269",
+   "lat": 25.0243766,
+   "lng": 121.5011968,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 318173776,
+     "name": "壽德公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1230325973",
+   "lat": 25.1145203,
+   "lng": 121.533914,
+   "tags": {
+    "leisure": "playground",
+    "name": "天母夢想公園"
+   },
+   "parks": [
+    {
+     "area": 250474551,
+     "name": "天母運動公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1238557276",
+   "lat": 25.0857927,
+   "lng": 121.5559071,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 539967068,
+     "name": "敬業公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1239529511",
+   "lat": 25.0175399,
+   "lng": 121.4924357,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 349570054,
+     "name": "華中河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1239529512",
+   "lat": 25.0176688,
+   "lng": 121.4925884,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 349570054,
+     "name": "華中河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1239529513",
+   "lat": 25.0177705,
+   "lng": 121.4923972,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 349570054,
+     "name": "華中河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1239629465",
+   "lat": 25.0428816,
+   "lng": 121.4997126,
+   "tags": {
+    "fixme": "resurvey",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 349570064,
+     "name": "龍山河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1259049087",
+   "lat": 25.0469535,
+   "lng": 121.580214,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 210687179,
+     "name": "五分埔公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1262196739",
+   "lat": 25.0522129,
+   "lng": 121.5678791,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 260122177,
+     "name": "寶清公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1291950277",
+   "lat": 25.0150169,
+   "lng": 121.5596346,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3604820139,
+     "name": "黎和生態公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1292262558",
+   "lat": 25.0053581,
+   "lng": 121.5656081,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1307521149",
+   "lat": 25.0196856,
+   "lng": 121.5235703,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w1309438889",
+   "lat": 25.0701404,
+   "lng": 121.5981451,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1309438890",
+   "lat": 25.0703142,
+   "lng": 121.5970217,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1322072575",
+   "lat": 25.014285,
+   "lng": 121.5369768,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1323145791",
+   "lat": 25.0137559,
+   "lng": 121.5362359,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1323146434",
+   "lat": 25.0141738,
+   "lng": 121.5365263,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1323275631",
+   "lat": 25.0385024,
+   "lng": 121.5839044,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 249528278,
+     "name": "福德公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1327484615",
+   "lat": 25.0212713,
+   "lng": 121.5467173,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1327484616",
+   "lat": 25.0220406,
+   "lng": 121.5465741,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1339545158",
+   "lat": 25.0369115,
+   "lng": 121.5649371,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1341554072",
+   "lat": 25.0314069,
+   "lng": 121.5748483,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 218906239,
+     "name": "虎林公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1341564322",
+   "lat": 25.0312633,
+   "lng": 121.5772888,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 218489810,
+     "name": "永春崗公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1341564323",
+   "lat": 25.0314081,
+   "lng": 121.5772485,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 218489810,
+     "name": "永春崗公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1341564324",
+   "lat": 25.0315252,
+   "lng": 121.5773886,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 218489810,
+     "name": "永春崗公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1342454623",
+   "lat": 25.1085634,
+   "lng": 121.519682,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1342454630",
+   "lat": 25.1076549,
+   "lng": 121.52028,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1342454656",
+   "lat": 25.1115983,
+   "lng": 121.5175684,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344369508",
+   "lat": 25.0528842,
+   "lng": 121.5263926,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 106335689,
+     "name": "林森公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344369509",
+   "lat": 25.0527488,
+   "lng": 121.526005,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 106335689,
+     "name": "林森公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344369510",
+   "lat": 25.0528827,
+   "lng": 121.5261937,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 106335689,
+     "name": "林森公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344369511",
+   "lat": 25.0527321,
+   "lng": 121.5262534,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 106335689,
+     "name": "林森公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344539702",
+   "lat": 25.056483,
+   "lng": 121.5241483,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 494737325,
+     "name": "中安公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344827829",
+   "lat": 25.0312422,
+   "lng": 121.5666365,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 330187845,
+     "name": "三張里公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1344827831",
+   "lat": 25.0309395,
+   "lng": 121.5669465,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 330187845,
+     "name": "三張里公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1345143757",
+   "lat": 25.0279598,
+   "lng": 121.5701232,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 27246849,
+     "name": "三犁公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1346846076",
+   "lat": 25.0973512,
+   "lng": 121.5160062,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1347999064",
+   "lat": 25.0896175,
+   "lng": 121.514891,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 596364977,
+     "name": "百齡右岸河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1349908783",
+   "lat": 25.0248336,
+   "lng": 121.5643032,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 453947668,
+     "name": "惠安公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1349908786",
+   "lat": 25.0245112,
+   "lng": 121.564362,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 453947668,
+     "name": "惠安公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1371836420",
+   "lat": 25.0997824,
+   "lng": 121.4989565,
+   "tags": {
+    "layer": "-1",
+    "leisure": "playground",
+    "location": "underground",
+    "playground": "slide"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1387417813",
+   "lat": 25.0144646,
+   "lng": 121.4978918,
+   "tags": {
+    "leisure": "playground",
+    "playground": "sandpit"
+   },
+   "parks": [
+    {
+     "area": 349570054,
+     "name": "華中河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1387417878",
+   "lat": 25.0934857,
+   "lng": 121.5099111,
+   "tags": {
+    "leisure": "playground",
+    "name": "水上小蟹公園"
+   },
+   "parks": [
+    {
+     "area": 542441807,
+     "name": "百齡左岸河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1389684652",
+   "lat": 25.0438357,
+   "lng": 121.5673052,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 278136702,
+     "name": "革新公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1389965671",
+   "lat": 25.0432643,
+   "lng": 121.5678789,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3617743535,
+     "name": "厚生廣場"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1389965676",
+   "lat": 25.0424631,
+   "lng": 121.5697531,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 431945129,
+     "name": "富生二公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1389965677",
+   "lat": 25.0421918,
+   "lng": 121.569808,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3607843882,
+     "name": "富生公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1390277318",
+   "lat": 25.0474824,
+   "lng": 121.5719229,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 516129748,
+     "name": "雅祥公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1390296809",
+   "lat": 25.0418321,
+   "lng": 121.5706613,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1390599820",
+   "lat": 25.0352105,
+   "lng": 121.5733143,
+   "tags": {
+    "leisure": "playground",
+    "wheelchair": "yes"
+   },
+   "parks": [
+    {
+     "area": 3618418040,
+     "name": "松德公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "信義區"
+    }
+   ]
+  },
+  {
+   "ref": "w1425587255",
+   "lat": 25.1287199,
+   "lng": 121.5767469,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1429740906",
+   "lat": 24.9811958,
+   "lng": 121.5664611,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1429740907",
+   "lat": 24.9811908,
+   "lng": 121.5665844,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1429740908",
+   "lat": 24.9811367,
+   "lng": 121.5666897,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 445895115,
+     "name": "道南河濱公園右岸"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "文山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1450839740",
+   "lat": 25.0485001,
+   "lng": 121.5818603,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3616051380,
+     "name": "合樂公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "南港區"
+    }
+   ]
+  },
+  {
+   "ref": "w1454572601",
+   "lat": 25.0482478,
+   "lng": 121.5220985,
+   "tags": {
+    "leisure": "playground",
+    "playground": "swing"
+   },
+   "parks": [
+    {
+     "area": 3605286459,
+     "name": "華山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1454572603",
+   "lat": 25.04828,
+   "lng": 121.5219272,
+   "tags": {
+    "leisure": "playground",
+    "playground": "slide"
+   },
+   "parks": [
+    {
+     "area": 3605286459,
+     "name": "華山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1454789347",
+   "lat": 25.041826,
+   "lng": 121.5320176,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 207614903,
+     "name": "忠孝公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w1478741406",
+   "lat": 25.0530255,
+   "lng": 121.5412367,
+   "tags": {
+    "leisure": "playground",
+    "name": "戰地英壕遊戲場",
+    "name:en": "Battlefied of the Braves"
+   },
+   "parks": [
+    {
+     "area": 3616410525,
+     "name": "興國公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中山區"
+    }
+   ]
+  },
+  {
+   "ref": "w1486473798",
+   "lat": 25.0684252,
+   "lng": 121.6191295,
+   "tags": {
+    "leisure": "playground",
+    "surface": "rubber"
+   },
+   "parks": [
+    {
+     "area": 3620251103,
+     "name": "樂活公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1491389291",
+   "lat": 25.0344529,
+   "lng": 121.5245477,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1535748860",
+   "lat": 25.0436579,
+   "lng": 121.5431069,
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 3606410362,
+     "name": "瑠公圳公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大安區"
+    }
+   ]
+  },
+  {
+   "ref": "w1546237506",
+   "lat": 25.03911,
+   "lng": 121.5307462,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 207614905,
+     "name": "文光公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "中正區"
+    }
+   ]
+  },
+  {
+   "ref": "w1547619001",
+   "lat": 25.0882814,
+   "lng": 121.5877663,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 284784730,
+     "name": "金瑞公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "內湖區"
+    }
+   ]
+  },
+  {
+   "ref": "w1564134466",
+   "lat": 25.0507076,
+   "lng": 121.5108988,
+   "tags": {
+    "leisure": "playground",
+    "surface": "rubber"
+   },
+   "parks": [
+    {
+     "area": 3607832374,
+     "name": "塔城公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "大同區"
+    }
+   ]
+  },
+  {
+   "ref": "w1564918216",
+   "lat": 25.0256711,
+   "lng": 121.5027142,
+   "tags": {
+    "access": "private",
+    "leisure": "playground",
+    "max_age": "12",
+    "min_age": "6",
+    "surface": "paved"
+   },
+   "parks": [],
+   "districts": [
+    {
+     "level": 7,
+     "name": "萬華區"
+    }
+   ]
+  },
+  {
+   "ref": "w1569098820",
+   "lat": 25.109711,
+   "lng": 121.5299204,
+   "tags": {
+    "leisure": "playground",
+    "surface": "artificial_turf;gravel"
+   },
+   "parks": [
+    {
+     "area": 3604623524,
+     "name": "蘭雅公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1569098822",
+   "lat": 25.1100531,
+   "lng": 121.529152,
+   "tags": {
+    "leisure": "playground",
+    "playground": "structure",
+    "surface": "gravel"
+   },
+   "parks": [
+    {
+     "area": 250475197,
+     "name": "蘭雅一號公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "士林區"
+    }
+   ]
+  },
+  {
+   "ref": "w1571968404",
+   "lat": 25.150884,
+   "lng": 121.5482826,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 407219173,
+     "name": "前山公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "北投區"
+    }
+   ]
+  },
+  {
+   "ref": "w1581854293",
+   "lat": 25.0659413,
+   "lng": 121.5683336,
+   "tags": {
+    "leisure": "playground"
+   },
+   "parks": [
+    {
+     "area": 468371626,
+     "name": "觀山河濱公園"
+    }
+   ],
+   "districts": [
+    {
+     "level": 7,
+     "name": "松山區"
+    }
+   ]
+  }
+ ]
+}
