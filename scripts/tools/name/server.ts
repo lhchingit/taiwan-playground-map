@@ -1,10 +1,11 @@
 // 人工命名工具（只在本機使用）：pnpm tool:name → http://localhost:4101
-// 列出各縣市沒有名稱（或名稱是用地編號）的遊戲場，在地圖上確認後命名或排除，寫入 data/raw/<縣市>/manual-names.tsv。
+// 列出各縣市沒有名稱（或名稱是用地編號）的遊戲場，在地圖上確認後命名或排除，寫入 data/raw/<縣市>/manual-names.tsv
+//（臺北市的 OSM 遊戲場寫入 osm-manual-names.tsv）。
 // 只綁定 127.0.0.1，不是網站的一部分，不會部署。之後重新執行該縣市的匯入腳本套用結果。
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
 import { dirname, join, resolve } from 'node:path';
-import { CITIES, loadAll, loadItems, namesPath, readNames } from './items';
+import { CITIES, loadAll, loadItems, namesFileFor, readNamesFile, type NamesFile } from './items';
 import {
   BASES,
   EXCLUDE,
@@ -45,11 +46,10 @@ function send(res: ServerResponse, status: number, body: unknown, type = 'applic
 
 /** root：資料所在的資料夾（測試時指向暫存副本） */
 export function createNameServer(root: string): Server {
-  const save = (city: string, entries: NameEntry[]) => {
-    const c = CITIES.find((x) => x.code === city)!;
-    const path = join(root, namesPath(city));
+  const save = (file: NamesFile, entries: NameEntry[]) => {
+    const path = join(root, file.path);
     mkdirSync(dirname(path), { recursive: true });
-    writeFileSync(path, serializeNamesFile(entries, c.key));
+    writeFileSync(path, serializeNamesFile(entries, file.key));
   };
 
   return createServer(async (req, res) => {
@@ -79,12 +79,14 @@ export function createNameServer(root: string): Server {
           by: String(b.by ?? '').trim(),
           date: today(),
         };
-        if (!loadItems(root, city.code).some((i) => i.key === entry.key)) {
+        const item = loadItems(root, city.code).find((i) => i.key === entry.key);
+        if (!item) {
           return send(res, 400, { errors: [`待處理清單裡沒有 ${entry.key}`] });
         }
-        const errors = validateName(entry, { allowExclude: city.allowExclude });
+        const file = namesFileFor(city, item.kind);
+        const errors = validateName(entry, { allowExclude: file.allowExclude });
         if (errors.length > 0) return send(res, 400, { errors });
-        save(city.code, upsertName(readNames(root, city.code), entry));
+        save(file, upsertName(readNamesFile(root, file.path), entry));
         return send(res, 200, { ok: true, entry });
       }
 
@@ -92,9 +94,11 @@ export function createNameServer(root: string): Server {
         const city = CITIES.find((c) => c.code === url.searchParams.get('city'));
         if (!city) return send(res, 400, { errors: ['沒有這個縣市'] });
         const key = url.searchParams.get('key') ?? '';
+        const item = loadItems(root, city.code).find((i) => i.key === key);
+        const file = namesFileFor(city, item?.kind ?? 'unnamed');
         save(
-          city.code,
-          readNames(root, city.code).filter((e) => e.key !== key),
+          file,
+          readNamesFile(root, file.path).filter((e) => e.key !== key),
         );
         return send(res, 200, { ok: true });
       }

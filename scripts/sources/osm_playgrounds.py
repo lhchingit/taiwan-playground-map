@@ -141,11 +141,11 @@ def hold_suspicious(groups, manual, strict=False):
     return [g for g in groups if not held(g)], [g for g in groups if held(g)]
 
 
-def suspicious_rows(held, link):
-    """named-suspicious.csv 的列（命名工具讀這個檔）"""
+def suspicious_rows(held, link, names_file="manual-names.tsv"):
+    """named-suspicious.csv 的列（命名工具讀這個檔）；names_file：處理方式裡寫的命名結果檔"""
     return [[g["members"][0]["ref"], g["district"] or "", g["members"][0]["lat"], g["members"][0]["lng"],
              link(g["members"][0]["ref"]), g["name"],
-             "是公共遊戲場就在 manual-names.tsv 照名稱命名，不是就填「（排除）」"]
+             f"是公共遊戲場就在 {names_file} 照名稱命名，不是就填「（排除）」"]
             for g in sorted(held, key=lambda g: ref_key(g["members"][0]["ref"]))]
 
 

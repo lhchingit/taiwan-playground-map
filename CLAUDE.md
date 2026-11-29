@@ -52,7 +52,7 @@ python -m unittest discover -s scripts/tests -t scripts   # 匯入腳本的測�
 
 - **不可以把 Google Maps / Places 的任何資料存進資料庫或 seed**，包括座標、評論、照片、評分。
   座標來源只能是 OpenStreetMap、內政部 TGOS、政府開放資料（政府資料開放授權條款，decisions D21），或實地測量。
-  （新竹市等縣市的座標來自 OpenStreetMap，臺北市、臺南市來自市府的開放資料；地圖與資料頁需標示「© OpenStreetMap contributors」。）
+  （新竹市等縣市的座標來自 OpenStreetMap；臺北市、臺南市的官方場地來自市府的開放資料，官方沒有的（例如臺北的河濱公園）用 OSM 補充；地圖與資料頁需標示「© OpenStreetMap contributors」。）
 - 網路文章與評論只能當成「查證線索」，事實要重新整理並標註來源，不可複製原文。
 - 使用者上傳的照片：伺服器端移除 EXIF（含 GPS），審核通過前不公開。
 - 不在 log 或分析事件裡記錄使用者的精確定位；距離計算在前端完成。

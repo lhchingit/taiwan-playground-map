@@ -66,7 +66,7 @@
 | `hsq` | 新竹縣 | `hsinchu-county` | OSM | `import_osm_city.py hsq` |
 | `tyc` | 桃園市 | `taoyuan` | 桃園市公園＋OSM 補充 | `import_tycg.py` |
 | `mlc` | 苗栗縣 | `miaoli` | OSM；新聞與網路文章（research.json） | `import_osm_city.py mlc` |
-| `tpe` | 臺北市 | `taipei` | 公園處設施資料（D21） | `import_pkl.py` |
+| `tpe` | 臺北市 | `taipei` | 公園處設施資料（D21）＋OSM 補充 | `import_pkl.py` |
 | `nwt` | 新北市 | `new-taipei` | OSM＋官方清單補地址 | `import_osm_city.py nwt` |
 | `txg` | 臺中市 | `taichung` | OSM＋公園綠地清冊補地址、面積；美樂地網站與兒童遊具開放資料（research.json） | `import_osm_city.py txg` |
 | `khh` | 高雄市 | `kaohsiung` | OSM | `import_osm_city.py khh` |
@@ -236,7 +236,7 @@ OSM 遊戲場的以下欄位**全部是 `u`**，靠家長回報：
   - `unnamed.csv`（沒有名稱）
   - `osm-near-official.csv`（離官方很近）
   - `named-suspicious.csv`（名稱可疑）
-  - 臺北的 `odd-names.csv`（用地編號）
+  - 臺北的 `odd-names.csv`（用地編號，寫進 `manual-names.tsv`、鍵是編號）；臺北的 OSM 遊戲場另外寫進 `osm-manual-names.tsv`（鍵是 OSM）
 - **還不能處理：** 臺南的 `odd-names-official.csv`（官方用地編號名稱）。
 - **依據只有三種：** OSM 地圖上可見的名稱、實地確認、政府公告。伺服器端也會檢查。
 - **排除理由：** OSM 標錯／不是遊戲場、私人社區、在學校或機關內、與官方場地是同一處。排除不用填名稱。

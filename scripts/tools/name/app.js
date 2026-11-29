@@ -110,7 +110,7 @@ function renderItem() {
       .join('') || '<li class="meta">附近沒有有名稱的地點</li>';
   $('#name').value = i.done && i.done.name !== state.data.exclude ? i.done.name : '';
   $('#basis').value = i.done && state.data.bases.includes(i.done.basis) ? i.done.basis : '';
-  $('#excludeBox').hidden = !city().allowExclude;
+  $('#excludeBox').hidden = !i.allowExclude;
   $('#undo').hidden = !i.done;
   $('#status').textContent = i.done ? `已處理：${i.done.name}（${i.done.basis}）` : '';
   $('#errors').textContent = '';
@@ -166,7 +166,7 @@ async function post(body) {
 
 const save = () => post({ action: 'name', name: $('#name').value, basis: $('#basis').value });
 const exclude = () => {
-  if (!city().allowExclude) return;
+  if (!current()?.allowExclude) return;
   post({ action: 'exclude', basis: $('#reason').value });
 };
 
