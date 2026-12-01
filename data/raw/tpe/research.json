@@ -1535,6 +1535,41 @@
    "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 瑠公圳公園A",
    "url": "https://parks.gov.taipei/playground/content/m102.php?sid=1063",
    "kind": "article"
+  },
+  "heo-2019-daonan": {
+   "label": "新聞：臺北市水利處新聞稿 2019-04 道南河濱公園恆光橋下游共融式遊戲場開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=2B92ACDAAF7CA33F",
+   "kind": "news"
+  },
+  "heo-2020-dajia": {
+   "label": "新聞：臺北市水利處新聞稿 2020-04 大佳河濱共融式遊戲場第三期開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=48AC28AE0584D4AA",
+   "kind": "news"
+  },
+  "heo-2021-riverside": {
+   "label": "新聞：臺北市水利處新聞稿 2021-04 北市河濱遊戲場總整理（大佳、道南、華中）",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&s=0A0518C7EA55B73D",
+   "kind": "news"
+  },
+  "heo-2021-zhongzheng": {
+   "label": "新聞：臺北市水利處新聞稿 2021-09 中正河濱公園兒童遊戲場開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=C9ABC04D5BD150C6",
+   "kind": "news"
+  },
+  "tpepark-734": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 蘭雅1號公園",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=734",
+   "kind": "article"
+  },
+  "tpepark-840": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 蘭雅公園",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=840",
+   "kind": "article"
+  },
+  "tpepark-975": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 線形公園-北投34號（一德里）",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=975",
+   "kind": "article"
   }
  },
  "parks": {
@@ -1663,6 +1698,14 @@
   "tpe-osm-w855924397": [
    "tpepark-949",
    "市府兒童遊戲場網站稱為「基隆河沖洗溝加蓋綠地A」「基隆河沖洗溝加蓋綠地B」"
+  ],
+  "tpe-osm-n14293178217": [
+   "tpepark-734",
+   "市府兒童遊戲場網站稱為「蘭雅1號公園」"
+  ],
+  "tpe-osm-w1229274657": [
+   "tpepark-975",
+   "市府兒童遊戲場網站稱為「線形公園-北投34號（一德里）」"
   ]
  },
  "places": {
@@ -5892,6 +5935,198 @@
     "tpepark-871",
     "市府兒童遊戲場網站的周邊設施列有廁所、無障礙廁所",
     "2026-10-26"
+   ]
+  },
+  "tpe-osm-w863482747": {
+   "slide": [
+    "y",
+    "heo-2020-dajia",
+    "有貝殼造型的磨石子溜滑梯",
+    "2026-12-01"
+   ],
+   "swing": [
+    "y",
+    "heo-2020-dajia",
+    "第三期有五種鞦韆，包括親子、飛盤、雙人鞦韆",
+    "2026-12-01"
+   ],
+   "zipline": [
+    "y",
+    "heo-2020-dajia",
+    "第三期有雙軌道滑索，另有單點式與座椅式滑索各一座",
+    "2026-12-01"
+   ],
+   "rope_net": [
+    "y",
+    "heo-2021-riverside",
+    "有章魚腳造型的攀爬網",
+    "2026-12-01"
+   ],
+   "balance": [
+    "y",
+    "heo-2020-dajia",
+    "有平衡木與跳樁",
+    "2026-12-01"
+   ],
+   "spinner": [
+    "y",
+    "heo-2021-riverside",
+    "有旋轉座椅",
+    "2026-12-01"
+   ],
+   "sandpit": [
+    "y",
+    "heo-2020-dajia",
+    "海洋遊戲場旁有 2017 年完工的共融式沙坑",
+    "2026-12-01"
+   ]
+  },
+  "tpe-osm-n12843352793": {
+   "slide": [
+    "y",
+    "heo-2021-riverside",
+    "滑溜小丘區有磨石子溜滑梯",
+    "2026-12-01"
+   ],
+   "climbing_wall": [
+    "y",
+    "heo-2021-riverside",
+    "滑溜小丘區有攀岩牆",
+    "2026-12-01"
+   ],
+   "swing": [
+    "y",
+    "heo-2021-riverside",
+    "鞦韆區有旋轉鞦韆、飛盤鞦韆，以及平板式與座椅式鞦韆",
+    "2026-12-01"
+   ],
+   "music": [
+    "y",
+    "heo-2021-riverside",
+    "音樂主題，有敲擊鼓、鐵琴、音樂沙鈴等音樂遊具",
+    "2026-12-01"
+   ],
+   "inclusive": [
+    "y",
+    "heo-2021-riverside",
+    "有共融飛盤鞦韆，水利處說身心障礙的孩子也能一起玩",
+    "2026-12-01"
+   ]
+  },
+  "tpe-osm-w497972875": {
+   "slide": [
+    "y",
+    "heo-2019-daonan",
+    "有溜滑梯，滑梯下方設有身障孩子的停等區",
+    "2026-12-01"
+   ],
+   "swing": [
+    "y",
+    "heo-2019-daonan",
+    "有鞦韆區",
+    "2026-12-01"
+   ],
+   "climbing": [
+    "y",
+    "heo-2019-daonan",
+    "有攀爬區",
+    "2026-12-01"
+   ],
+   "balance": [
+    "y",
+    "heo-2019-daonan",
+    "照片說明有分齡的梅花樁與平衡木區",
+    "2026-12-01"
+   ],
+   "spinner": [
+    "y",
+    "heo-2019-daonan",
+    "有旋轉區，照片說明的遊具叫「天旋地轉」",
+    "2026-12-01"
+   ],
+   "sandpit": [
+    "y",
+    "heo-2019-daonan",
+    "沙坑有擴大",
+    "2026-12-01"
+   ],
+   "sand_table": [
+    "y",
+    "heo-2019-daonan",
+    "有淘沙桌，沙可以順著水流到沙坑",
+    "2026-12-01"
+   ],
+   "music": [
+    "y",
+    "heo-2019-daonan",
+    "有音樂沙鈴",
+    "2026-12-01"
+   ],
+   "handwash": [
+    "y",
+    "heo-2019-daonan",
+    "有沖洗區，可以洗手、洗腳和沖洗玩沙工具",
+    "2026-12-01"
+   ],
+   "footwash": [
+    "y",
+    "heo-2019-daonan",
+    "有沖洗區，可以洗手、洗腳和沖洗玩沙工具",
+    "2026-12-01"
+   ],
+   "inclusive": [
+    "y",
+    "heo-2019-daonan",
+    "淘沙桌坐輪椅也能使用，乘涼礦車休憩區可以推入輪椅",
+    "2026-12-01"
+   ]
+  },
+  "tpe-osm-w984120452": {
+   "zipline": [
+    "y",
+    "heo-2021-zhongzheng",
+    "有溜索，以及環形滑軌",
+    "2026-12-01"
+   ],
+   "spring_rider": [
+    "y",
+    "heo-2021-zhongzheng",
+    "有小汽車、小巴士造型的搖搖遊具",
+    "2026-12-01"
+   ],
+   "balance": [
+    "y",
+    "heo-2021-zhongzheng",
+    "樹蔭下有跳樁平衡木區",
+    "2026-12-01"
+   ]
+  },
+  "tpe-osm-n14293178217": {
+   "spring_rider": [
+    "y",
+    "tpepark-734",
+    "市府兒童遊戲場網站的遊具列有搖搖樂",
+    "2026-12-01"
+   ],
+   "shade": [
+    "y",
+    "tpepark-734",
+    "市府兒童遊戲場網站的周邊設施列有遮陽設施",
+    "2026-12-01"
+   ]
+  },
+  "tpe-osm-w1569098820": {
+   "spinner": [
+    "y",
+    "tpepark-840",
+    "市府兒童遊戲場網站的遊具列有大轉轉杯",
+    "2026-12-01"
+   ],
+   "shade": [
+    "y",
+    "tpepark-840",
+    "市府兒童遊戲場網站的周邊設施列有遮陽設施",
+    "2026-12-01"
    ]
   }
  }

@@ -693,9 +693,10 @@ describe('pnpm seed', () => {
     expect(tpe?.places.length).toBeGreaterThan(0);
     const [c] = await sql`SELECT launched_at FROM cities WHERE code = 'tpe'`;
     expect(c?.launched_at).toBeNull();
-    // 遊具來自公園處設施資料（pkl），或市府兒童遊戲場網站（research.json，只補未知的項目，D20）
+    // 遊具來自公園處設施資料（pkl），或市府兒童遊戲場網站、水利處新聞稿（research.json，只補未知的項目，D20）
     const values = await sql`SELECT DISTINCT value, source_id = 'pkl' AS official,
-                                    source_id = 'pkl' OR source_id LIKE 'tpepark-%' AS known
+                                    source_id = 'pkl' OR source_id LIKE 'tpepark-%'
+                                      OR source_id LIKE 'heo-%' AS known
                              FROM place_attributes WHERE place_id LIKE 'tpe-%' ORDER BY 1, 2`;
     expect(values).toEqual([
       { value: 'y', official: false, known: true },

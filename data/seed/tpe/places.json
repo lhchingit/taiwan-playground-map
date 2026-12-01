@@ -1552,6 +1552,41 @@
    "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 瑠公圳公園A",
    "url": "https://parks.gov.taipei/playground/content/m102.php?sid=1063",
    "kind": "article"
+  },
+  "heo-2019-daonan": {
+   "label": "新聞：臺北市水利處新聞稿 2019-04 道南河濱公園恆光橋下游共融式遊戲場開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=2B92ACDAAF7CA33F",
+   "kind": "news"
+  },
+  "heo-2020-dajia": {
+   "label": "新聞：臺北市水利處新聞稿 2020-04 大佳河濱共融式遊戲場第三期開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=48AC28AE0584D4AA",
+   "kind": "news"
+  },
+  "heo-2021-riverside": {
+   "label": "新聞：臺北市水利處新聞稿 2021-04 北市河濱遊戲場總整理（大佳、道南、華中）",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&s=0A0518C7EA55B73D",
+   "kind": "news"
+  },
+  "heo-2021-zhongzheng": {
+   "label": "新聞：臺北市水利處新聞稿 2021-09 中正河濱公園兒童遊戲場開放",
+   "url": "https://heo.gov.taipei/News_Content.aspx?n=1FE45A3FEA3D194E&sms=72544237BBE4C5F6&s=C9ABC04D5BD150C6",
+   "kind": "news"
+  },
+  "tpepark-734": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 蘭雅1號公園",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=734",
+   "kind": "article"
+  },
+  "tpepark-840": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 蘭雅公園",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=840",
+   "kind": "article"
+  },
+  "tpepark-975": {
+   "label": "政府網站：臺北市公園路燈工程管理處 兒童遊戲場 線形公園-北投34號（一德里）",
+   "url": "https://parks.gov.taipei/playground/content/m102.php?sid=975",
+   "kind": "article"
   }
  },
  "labels": {
@@ -113686,19 +113721,19 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示了 5 處遊戲區。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示了 5 處遊戲區。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "滑溜小丘區有磨石子溜滑梯",
+     "at": "2026-12-01"
     },
     "swing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "鞦韆區有旋轉鞦韆、飛盤鞦韆，以及平板式與座椅式鞦韆",
+     "at": "2026-12-01"
     },
     "baby_swing": {
      "v": "u",
@@ -113743,10 +113778,10 @@
      "at": null
     },
     "climbing_wall": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "滑溜小丘區有攀岩牆",
+     "at": "2026-12-01"
     },
     "rope_net": {
      "v": "u",
@@ -113839,10 +113874,10 @@
      "at": null
     },
     "music": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "音樂主題，有敲擊鼓、鐵琴、音樂沙鈴等音樂遊具",
+     "at": "2026-12-01"
     },
     "chalk_wall": {
      "v": "u",
@@ -113911,10 +113946,10 @@
      "at": null
     },
     "inclusive": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "有共融飛盤鞦韆，水利處說身心障礙的孩子也能一起玩",
+     "at": "2026-12-01"
     }
    },
    "parking": {
@@ -113951,7 +113986,7 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示了 2 處遊戲區。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示了 2 處遊戲區。市府兒童遊戲場網站稱為「蘭雅1號公園」。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
      "v": "u",
@@ -113990,10 +114025,10 @@
      "at": null
     },
     "spring_rider": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "tpepark-734",
+     "note": "市府兒童遊戲場網站的遊具列有搖搖樂",
+     "at": "2026-12-01"
     },
     "spinner": {
      "v": "u",
@@ -114140,10 +114175,10 @@
      "at": null
     },
     "shade": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "tpepark-734",
+     "note": "市府兒童遊戲場網站的周邊設施列有遮陽設施",
+     "at": "2026-12-01"
     },
     "transit": {
      "v": "u",
@@ -115276,19 +115311,19 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示了 8 處遊戲區。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示了 8 處遊戲區。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有溜滑梯，滑梯下方設有身障孩子的停等區",
+     "at": "2026-12-01"
     },
     "swing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有鞦韆區",
+     "at": "2026-12-01"
     },
     "baby_swing": {
      "v": "u",
@@ -115321,16 +115356,16 @@
      "at": null
     },
     "spinner": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有旋轉區，照片說明的遊具叫「天旋地轉」",
+     "at": "2026-12-01"
     },
     "climbing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有攀爬區",
+     "at": "2026-12-01"
     },
     "climbing_wall": {
      "v": "u",
@@ -115345,10 +115380,10 @@
      "at": null
     },
     "balance": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "照片說明有分齡的梅花樁與平衡木區",
+     "at": "2026-12-01"
     },
     "suspension_bridge": {
      "v": "u",
@@ -115369,16 +115404,16 @@
      "at": null
     },
     "sandpit": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "沙坑有擴大",
+     "at": "2026-12-01"
     },
     "sand_table": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有淘沙桌，沙可以順著水流到沙坑",
+     "at": "2026-12-01"
     },
     "water_play": {
      "v": "u",
@@ -115429,10 +115464,10 @@
      "at": null
     },
     "music": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有音樂沙鈴",
+     "at": "2026-12-01"
     },
     "chalk_wall": {
      "v": "u",
@@ -115453,16 +115488,16 @@
      "at": null
     },
     "handwash": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有沖洗區，可以洗手、洗腳和沖洗玩沙工具",
+     "at": "2026-12-01"
     },
     "footwash": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "有沖洗區，可以洗手、洗腳和沖洗玩沙工具",
+     "at": "2026-12-01"
     },
     "shade": {
      "v": "u",
@@ -115501,10 +115536,10 @@
      "at": null
     },
     "inclusive": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2019-daonan",
+     "note": "淘沙桌坐輪椅也能使用，乘涼礦車休憩區可以推入輪椅",
+     "at": "2026-12-01"
     }
    },
    "parking": {
@@ -117131,19 +117166,19 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示了 5 處遊戲區：共融式遊樂場、滑梯區、鞦韆區。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示了 5 處遊戲區：共融式遊樂場、滑梯區、鞦韆區。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2020-dajia",
+     "note": "有貝殼造型的磨石子溜滑梯",
+     "at": "2026-12-01"
     },
     "swing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2020-dajia",
+     "note": "第三期有五種鞦韆，包括親子、飛盤、雙人鞦韆",
+     "at": "2026-12-01"
     },
     "baby_swing": {
      "v": "u",
@@ -117158,10 +117193,10 @@
      "at": null
     },
     "zipline": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2020-dajia",
+     "note": "第三期有雙軌道滑索，另有單點式與座椅式滑索各一座",
+     "at": "2026-12-01"
     },
     "seesaw": {
      "v": "u",
@@ -117176,10 +117211,10 @@
      "at": null
     },
     "spinner": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "有旋轉座椅",
+     "at": "2026-12-01"
     },
     "climbing": {
      "v": "u",
@@ -117194,16 +117229,16 @@
      "at": null
     },
     "rope_net": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-riverside",
+     "note": "有章魚腳造型的攀爬網",
+     "at": "2026-12-01"
     },
     "balance": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2020-dajia",
+     "note": "有平衡木與跳樁",
+     "at": "2026-12-01"
     },
     "suspension_bridge": {
      "v": "u",
@@ -117224,10 +117259,10 @@
      "at": null
     },
     "sandpit": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2020-dajia",
+     "note": "海洋遊戲場旁有 2017 年完工的共融式沙坑",
+     "at": "2026-12-01"
     },
     "sand_table": {
      "v": "u",
@@ -117661,7 +117696,7 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場：哈囉公園。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示的遊戲場：哈囉公園。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
      "v": "u",
@@ -117688,10 +117723,10 @@
      "at": null
     },
     "zipline": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-zhongzheng",
+     "note": "有溜索，以及環形滑軌",
+     "at": "2026-12-01"
     },
     "seesaw": {
      "v": "u",
@@ -117700,10 +117735,10 @@
      "at": null
     },
     "spring_rider": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-zhongzheng",
+     "note": "有小汽車、小巴士造型的搖搖遊具",
+     "at": "2026-12-01"
     },
     "spinner": {
      "v": "u",
@@ -117730,10 +117765,10 @@
      "at": null
     },
     "balance": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "heo-2021-zhongzheng",
+     "note": "樹蔭下有跳樁平衡木區",
+     "at": "2026-12-01"
     },
     "suspension_bridge": {
      "v": "u",
@@ -118721,7 +118756,7 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示的遊戲場。市府兒童遊戲場網站稱為「線形公園-北投34號（一德里）」。遊具與設施還沒有資料，歡迎回報。",
    "attrs": {
     "slide": {
      "v": "u",
@@ -120311,7 +120346,7 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示的遊戲場。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
      "v": "u",
@@ -120356,10 +120391,10 @@
      "at": null
     },
     "spinner": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "tpepark-840",
+     "note": "市府兒童遊戲場網站的遊具列有大轉轉杯",
+     "at": "2026-12-01"
     },
     "climbing": {
      "v": "u",
@@ -120500,10 +120535,10 @@
      "at": null
     },
     "shade": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "tpepark-840",
+     "note": "市府兒童遊戲場網站的周邊設施列有遮陽設施",
+     "at": "2026-12-01"
     },
     "transit": {
      "v": "u",
