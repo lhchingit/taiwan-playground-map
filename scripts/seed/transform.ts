@@ -45,6 +45,11 @@ export type PlaceRow = {
   hours: string | null;
   surface: string | null;
   status: string;
+  /** 維修中／已封閉時的預計恢復日期、原因、來源與確認日期（research.json 的 status）；其他是 null */
+  status_until: string | null;
+  status_note: string | null;
+  status_source: string | null;
+  status_verified_at: string | null;
   summary: string | null;
   /** 座標來源說明（OSM 編號等） */
   coord_source: string | null;
@@ -162,6 +167,10 @@ export function toSeedRows(
     hours: p.hours,
     surface: p.surface,
     status: p.status,
+    status_until: p.status_until ?? null,
+    status_note: p.status_note ?? null,
+    status_source: p.status_src ?? null,
+    status_verified_at: p.status_at ?? null,
     summary: p.summary,
     coord_source: p.source_coords ?? null,
     listing_source: p.listing_src ?? null,

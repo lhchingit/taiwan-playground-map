@@ -68,6 +68,14 @@ export interface Place {
   hours: string | null;
   surface: string | null;
   status: PlaceStatus;
+  /** 維修中／已封閉的預計恢復日期（YYYY-MM-DD），只有 research.json 的 status 會填（decisions D20） */
+  status_until?: string | null;
+  /** 維修中／已封閉的原因 */
+  status_note?: string | null;
+  /** 狀態的來源（來源 key）；維修中／已封閉一定要有 */
+  status_src?: string | null;
+  /** 狀態的確認日期（YYYY-MM-DD） */
+  status_at?: string | null;
   summary: string | null;
   attrs: Record<string, AttrValue>;
   parking: Parking;

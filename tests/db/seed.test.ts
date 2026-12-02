@@ -200,6 +200,61 @@ describe('pnpm seed', () => {
     }
   });
 
+  it('research.json 的封閉狀態：寫入狀態、預計恢復日期、原因、來源；會員回報的優先；拿掉後恢復開放', async () => {
+    const target = seed.places[0]!;
+    const src = Object.keys(seed.sources)[0]!;
+    const [before] = await sql`SELECT updated_at FROM places WHERE id = ${target.id}`;
+    const closed = structuredClone(seed);
+    Object.assign(closed.places[0]!, {
+      status: 'closed',
+      status_until: '2028-12-31',
+      status_note: '測試：整建工程施工中',
+      status_src: src,
+      status_at: '2026-12-01',
+    });
+    const read = () => sql`
+      SELECT status, status_until::text AS until, status_note AS note, status_source AS source,
+             status_verified_at::text AS at FROM places WHERE id = ${target.id}`;
+    try {
+      expect((await runSeed(sql, closed)).changes.places_upserted).toBe(1);
+      expect((await read())[0]).toEqual({
+        status: 'closed',
+        until: '2028-12-31',
+        note: '測試：整建工程施工中',
+        source: src,
+        at: '2026-12-01',
+      });
+      // 再匯入一次沒有變動
+      expect((await runSeed(sql, closed)).changes.places_upserted).toBe(0);
+      // 會員回報（審核後套用）的狀態不被匯入覆蓋
+      await sql`UPDATE places SET status = 'maintenance', status_until = NULL, status_note = '使用者回報',
+                                 status_source = 'user', status_verified_at = '2026-12-02'
+                WHERE id = ${target.id}`;
+      await runSeed(sql, closed);
+      expect((await read())[0]).toEqual({
+        status: 'maintenance',
+        until: null,
+        note: '使用者回報',
+        source: 'user',
+        at: '2026-12-02',
+      });
+      // 不是會員回報時，拿掉 status 重新匯入就恢復開放、四欄清空
+      await sql`UPDATE places SET status_source = ${src} WHERE id = ${target.id}`;
+      await runSeed(sql, seed);
+      expect((await read())[0]).toEqual({
+        status: 'open',
+        until: null,
+        note: null,
+        source: null,
+        at: null,
+      });
+    } finally {
+      await sql`UPDATE places SET status = 'open', status_until = NULL, status_note = NULL, status_source = NULL,
+                                 status_verified_at = NULL, updated_at = ${before!.updated_at}
+                WHERE id = ${target.id}`;
+    }
+  });
+
   it('由使用者建議建立的場地不在 places.json：不警告、--prune 也不刪除', async () => {
     const id = 'hsc-user-test';
     await sql`INSERT INTO places (id, name, city, geom, created_from_suggestion)

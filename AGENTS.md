@@ -40,6 +40,7 @@
 
 - **三態：** `y` 有、`n` 無、`u` 未知。**沒有資料就是 `u`**，數量 0 或空白也是 `u`，不能寫成 `n`。
 - **每筆事實都要有來源：** `place_attributes`、`place_parking` 的每一列都要有 `source_id` 與 `verified_at`。
+  - 場地維修中／已封閉（`research.json` 的 `status`）也要有來源與確認日期，而且來源要明寫「已經」封閉；只寫「將會暫停開放」的不填（D20）。
 - **不可以用 Google。** 不能存 Google 的座標、評論、照片、評分，也不能用 Google 查名稱或位置。
   - **座標來源只能是：**
     - OpenStreetMap

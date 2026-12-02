@@ -1,4 +1,4 @@
-"""人工查證（sources/research.py）：遊具與設施、OSM 只畫了公園的遊戲場、別名；格式有錯時中止"""
+"""人工查證（sources/research.py）：遊具與設施、OSM 只畫了公園的遊戲場、別名、停車、封閉／維修；格式有錯時中止"""
 import copy
 import unittest
 
@@ -282,6 +282,48 @@ class AkaTest(unittest.TestCase):
         with self.assertRaises(research.ResearchError) as e:
             research.apply(data(aka={"hsq-osm-w7": ["news-1", "別名"]}), [place()], ["slide", "toilet"])
         self.assertIn("aka hsq-osm-w7：沒有這個場地", str(e.exception))
+
+
+def with_status(**entry):
+    e = {"status": "closed", "until": "2028-12-31", "note": "整建工程施工中", "src": "news-1"}
+    e.update(entry)
+    return data(places={}, status={"hsq-osm-w1": e})
+
+
+class StatusTest(unittest.TestCase):
+    def test_sets_status_and_source(self):
+        places = [dict(place(), status="open"), dict(place("hsq-osm-w2"), status="open")]
+        sources = research.apply(with_status(), places, ["slide"])
+        p = places[0]
+        self.assertEqual((p["status"], p["status_until"], p["status_note"], p["status_src"], p["status_at"]),
+                         ("closed", "2028-12-31", "整建工程施工中", "news-1", "2026-10-18"))
+        self.assertEqual(list(sources), ["news-1"])
+        # 沒有寫狀態的場地不加欄位（seed 檔不變）
+        self.assertEqual(places[1], dict(place("hsq-osm-w2"), status="open"))
+
+    def test_without_until_and_own_date(self):
+        places = [dict(place(), status="open")]
+        d = with_status(status="maintenance", at="2026-11-30")
+        del d["status"]["hsq-osm-w1"]["until"]
+        research.apply(d, places, ["slide"])
+        self.assertEqual((places[0]["status"], places[0]["status_until"], places[0]["status_at"]),
+                         ("maintenance", None, "2026-11-30"))
+
+    def assert_error(self, d, message):
+        with self.assertRaises(research.ResearchError) as e:
+            research.apply(d, [dict(place(), status="open")], ["slide"])
+        self.assertIn(message, str(e.exception))
+
+    def test_errors(self):
+        self.assert_error(data(places={}, status={"hsq-osm-w7": with_status()["status"]["hsq-osm-w1"]}),
+                          "hsq-osm-w7：沒有這個場地")
+        self.assert_error(data(places={}, status={"hsq-osm-w1": ["closed", "news-1"]}), "格式要是")
+        self.assert_error(with_status(status="open"), "status 只能是 closed/maintenance")
+        self.assert_error(with_status(src="blog-9"), "來源 blog-9 沒有定義")
+        self.assert_error(with_status(note=" "), "狀態：要有原因")
+        self.assert_error(with_status(until="2028 年底"), "預計恢復日期要是 YYYY-MM-DD")
+        self.assert_error(with_status(at="昨天"), "查證日期要是 YYYY-MM-DD")
+        self.assert_error(with_status(reason="施工"), "不認得的欄位 reason")
 
 
 if __name__ == "__main__":
