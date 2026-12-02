@@ -116,19 +116,23 @@ export async function runSeed(
 
     // 4. 場地（attrs 不寫，由 place_attributes 的 trigger 同步）
     //    開放時間、地面材質、費用、適合年齡、狀態的來源是使用者回報（審核後套用）時保留現有的值，跟屬性的規則一樣
+    //    狀態連同預計恢復日期、原因、來源、確認日期一起保留（research.json 的 status 才會寫這四欄）
     changes.places_upserted = (
       await sql`
       INSERT INTO places (id, name, city, district, address, geom, size_class, area_ha, stay_bucket, stay_source,
-                          age_min, age_max, fee, indoor, hours, surface, status, summary, coord_source,
+                          age_min, age_max, fee, indoor, hours, surface, status, status_until, status_note,
+                          status_source, status_verified_at, summary, coord_source,
                           listing_source, listing_verified_at)
       SELECT id, name, city, district, address,
              ST_SetSRID(ST_MakePoint(lng, lat), 4326)::geography,
-             size_class, area_ha, stay_bucket, stay_source, age_min, age_max, fee, indoor, hours, surface, status, summary,
+             size_class, area_ha, stay_bucket, stay_source, age_min, age_max, fee, indoor, hours, surface, status,
+             status_until, status_note, status_source, status_verified_at, summary,
              coord_source, listing_source, listing_verified_at
       FROM jsonb_to_recordset(${sql.json(rows.places)}) AS x(
         id text, name text, city text, district text, address text, lat float8, lng float8,
         size_class char(1), area_ha numeric, stay_bucket text, stay_source text, age_min smallint, age_max smallint,
-        fee text, indoor boolean, hours text, surface text, status text, summary text, coord_source text,
+        fee text, indoor boolean, hours text, surface text, status text, status_until date, status_note text,
+        status_source text, status_verified_at date, summary text, coord_source text,
         listing_source text, listing_verified_at date)
       ON CONFLICT (id) DO UPDATE SET
         name = EXCLUDED.name, city = EXCLUDED.city, district = EXCLUDED.district, address = EXCLUDED.address,
@@ -140,12 +144,21 @@ export async function runSeed(
         hours = CASE WHEN places.hours_source = ${USER_SOURCE} THEN places.hours ELSE EXCLUDED.hours END,
         surface = CASE WHEN places.surface_source = ${USER_SOURCE} THEN places.surface ELSE EXCLUDED.surface END,
         status = CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status ELSE EXCLUDED.status END,
+        status_until = CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_until
+                            ELSE EXCLUDED.status_until END,
+        status_note = CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_note
+                           ELSE EXCLUDED.status_note END,
+        status_verified_at = CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_verified_at
+                                  ELSE EXCLUDED.status_verified_at END,
+        status_source = CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_source
+                             ELSE EXCLUDED.status_source END,
         summary = EXCLUDED.summary, coord_source = EXCLUDED.coord_source,
         listing_source = EXCLUDED.listing_source, listing_verified_at = EXCLUDED.listing_verified_at,
         updated_at = now()
       WHERE (places.name, places.city, places.district, places.address, ST_AsEWKT(places.geom),
              places.size_class, places.area_ha, places.stay_bucket, places.stay_source, places.age_min, places.age_max,
-             places.fee, places.indoor, places.hours, places.surface, places.status, places.summary,
+             places.fee, places.indoor, places.hours, places.surface, places.status, places.status_until,
+             places.status_note, places.status_source, places.status_verified_at, places.summary,
              places.coord_source, places.listing_source, places.listing_verified_at)
         IS DISTINCT FROM
             (EXCLUDED.name, EXCLUDED.city, EXCLUDED.district, EXCLUDED.address, ST_AsEWKT(EXCLUDED.geom),
@@ -156,6 +169,11 @@ export async function runSeed(
              CASE WHEN places.hours_source = ${USER_SOURCE} THEN places.hours ELSE EXCLUDED.hours END,
              CASE WHEN places.surface_source = ${USER_SOURCE} THEN places.surface ELSE EXCLUDED.surface END,
              CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status ELSE EXCLUDED.status END,
+             CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_until ELSE EXCLUDED.status_until END,
+             CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_note ELSE EXCLUDED.status_note END,
+             CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_source ELSE EXCLUDED.status_source END,
+             CASE WHEN places.status_source = ${USER_SOURCE} THEN places.status_verified_at
+                  ELSE EXCLUDED.status_verified_at END,
              EXCLUDED.summary, EXCLUDED.coord_source, EXCLUDED.listing_source, EXCLUDED.listing_verified_at)`
     ).count;
 

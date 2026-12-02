@@ -50,6 +50,31 @@ describe('toSeedRows', () => {
     });
   });
 
+  it('狀態的預計恢復日期、原因、來源、確認日期：有就照寫，沒有是 null', () => {
+    expect(rows.places[1]).toMatchObject({
+      status: 'open',
+      status_until: null,
+      status_note: null,
+      status_source: null,
+      status_verified_at: null,
+    });
+    const closed = structuredClone(seed);
+    Object.assign(closed.places[0]!, {
+      status: 'closed',
+      status_until: '2028-12-31',
+      status_note: '整建工程',
+      status_src: 'est',
+      status_at: '2026-12-01',
+    });
+    expect(toSeedRows(closed).places[0]).toMatchObject({
+      status: 'closed',
+      status_until: '2028-12-31',
+      status_note: '整建工程',
+      status_source: 'est',
+      status_verified_at: '2026-12-01',
+    });
+  });
+
   it('依縣市產生範圍', () => {
     expect(rows.cities.map((c) => c.code)).toEqual(['tst']);
   });

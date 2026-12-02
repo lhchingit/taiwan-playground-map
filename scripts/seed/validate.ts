@@ -4,6 +4,8 @@ import type { SeedFile } from '../../src/types/place';
 const TRI = new Set(['y', 'n', 'u']);
 const PARKING_TYPE = new Set(['lot', 'street', 'none', 'u']);
 const PARKING_FEE = new Set(['free', 'paid', 'u']);
+const STATUS = new Set(['open', 'seasonal', 'maintenance', 'closed']);
+const STATUS_FIELDS = ['status_until', 'status_note', 'status_src', 'status_at'] as const;
 const SOURCE_KIND = new Set(['open_data', 'article', 'news', 'lead', 'estimate', 'user', 'survey']);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 // 台灣本島與離島的大致範圍，用來抓經緯度寫反或打錯
@@ -83,6 +85,17 @@ export function validateSeed(data: unknown): string[] {
       err(`${id}：area_ha 必須是非負數或 null`);
     if (typeof p.source_coords === 'string' && p.source_coords.includes('Google'))
       err(`${id}：座標來自 Google，不可存進資料庫`);
+
+    // 維修中／已封閉要有來源、確認日期與原因；其他狀態不帶這些欄位
+    if (!STATUS.has(p.status as string)) err(`${id}：status 不正確`);
+    else if (p.status === 'maintenance' || p.status === 'closed') {
+      needsSource(`${id}.status`, p.status_src, p.status_at);
+      if (typeof p.status_note !== 'string' || !p.status_note.trim()) err(`${id}.status：缺少原因`);
+      const until = p.status_until ?? null;
+      if (until !== null && !(typeof until === 'string' && DATE.test(until)))
+        err(`${id}.status：預計恢復日期必須是 YYYY-MM-DD`);
+    } else if (STATUS_FIELDS.some((f) => (p[f] ?? null) !== null))
+      err(`${id}.status：${String(p.status)} 不能有預計恢復日期、原因或來源`);
 
     if (!isObj(p.attrs)) {
       err(`${id}：缺少 attrs`);

@@ -86,6 +86,48 @@ describe('validateSeed', () => {
     expect(validateSeed(s).join()).toContain('parking：缺少來源');
   });
 
+  it('維修中／已封閉要有來源、確認日期與原因（research.json 的 status）', () => {
+    const ok = mutated((s) =>
+      Object.assign(first(s), {
+        status: 'closed',
+        status_until: '2028-12-31',
+        status_note: '整建工程',
+        status_src: 'yam',
+        status_at: '2026-12-01',
+      }),
+    );
+    expect(validateSeed(ok)).toEqual([]);
+    const noSource = mutated((s) =>
+      Object.assign(first(s), { status: 'closed', status_note: '整建工程' }),
+    );
+    expect(validateSeed(noSource).join()).toContain('status：缺少來源');
+    const noNote = mutated((s) =>
+      Object.assign(first(s), {
+        status: 'maintenance',
+        status_src: 'yam',
+        status_at: '2026-12-01',
+      }),
+    );
+    expect(validateSeed(noNote).join()).toContain('status：缺少原因');
+    const badUntil = mutated((s) =>
+      Object.assign(first(s), {
+        status: 'closed',
+        status_until: '2028 年底',
+        status_note: '整建工程',
+        status_src: 'yam',
+        status_at: '2026-12-01',
+      }),
+    );
+    expect(validateSeed(badUntil).join()).toContain('預計恢復日期必須是 YYYY-MM-DD');
+  });
+
+  it('開放中的場地不能帶封閉的欄位；status 只能是四種', () => {
+    const open = mutated((s) => Object.assign(first(s), { status_src: 'yam' }));
+    expect(validateSeed(open).join()).toContain('open 不能有預計恢復日期、原因或來源');
+    const bad = mutated((s) => Object.assign(first(s), { status: 'renovating' }));
+    expect(validateSeed(bad).join()).toContain('status 不正確');
+  });
+
   it('id 重複 → 錯誤', () => {
     const s = mutated((s) => s.places.push(structuredClone(first(s))));
     expect(validateSeed(s).join()).toContain('id 重複');

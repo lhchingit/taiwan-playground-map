@@ -7,10 +7,14 @@
    "aka": {"<場地 id>": ["<來源 key>", "<新聞或文章用的名稱>"]},
    "places": {"<場地 id>": {"<屬性 key>": ["y|n", "<來源 key>", "<重新整理的說明>", "<查證日期，選填>"]}},
    "parking": {"<場地 id>": {"type": "lot|street|none|u", "fee": "free|paid|u", "spaces": <格數，選填，只有 lot>,
-                            "src": "<來源 key>", "note": "<重新整理的說明>", "at": "<查證日期，選填>"}}}
+                            "src": "<來源 key>", "note": "<重新整理的說明>", "at": "<查證日期，選填>"}},
+   "status": {"<場地 id>": {"status": "maintenance|closed", "until": "<預計恢復日期，選填>",
+                           "note": "<原因，重新整理>", "src": "<來源 key>", "at": "<查證日期，選填>"}}}
 
 查證日期沒寫就用 verified_at；之後補查的項目寫自己的日期，先前查的項目日期不變。
 停車：type、fee、spaces 至少一項已知；type none（沒有停車）跟 n 一樣要來源明寫才填。
+狀態：來源明寫場地已經封閉或維修中才填（只說「將會」暫停開放的不填）；恢復開放就拿掉這一筆。
+寫進 places.status 與 status_until／status_note／status_source／status_verified_at（會員回報的狀態匯入時不覆蓋）。
 
 parks：OSM 公園裡沒有標遊戲場、但新聞、文章或政府開放資料寫明有的，用公園範圍中心點（data/raw/<縣市>/osm-parks.json，
 scripts/fetch_osm_parks.py）建立場地，名稱用 OSM 公園名稱；依據的來源記在 listing_src／listing_at（places.listing_source）。
@@ -26,6 +30,8 @@ VALUES = {"y", "n"}
 PARKING_TYPES = {"lot", "street", "none", "u"}
 PARKING_FEES = {"free", "paid", "u"}
 PARKING_FIELDS = {"type", "fee", "spaces", "src", "note", "at"}
+STATUSES = {"maintenance", "closed"}
+STATUS_FIELDS = {"status", "until", "note", "src", "at"}
 UNKNOWN_TAIL = "遊具與設施還沒有資料，歡迎回報。"
 RESEARCHED_TAIL = "部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。"
 # 補的項目全部來自政府開放資料（例如臺中市公園設施資料-兒童遊具）
@@ -199,11 +205,41 @@ def park_places(research, osm_parks, places, keys, city):
     return new, errors
 
 
+def validate_status(research, places):
+    errors = []
+    sources = research.get("sources") or {}
+    ids = {p["id"] for p in places}
+    for pid, e in (research.get("status") or {}).items():
+        where = f"{pid} 狀態"
+        if pid not in ids:
+            errors.append(f"{pid}：沒有這個場地")
+        if not isinstance(e, dict):
+            errors.append(f"{where}：格式要是 {{status, until（選填）, note, src, at（選填）}}")
+            continue
+        extra = sorted(set(e) - STATUS_FIELDS)
+        if extra:
+            errors.append(f"{where}：不認得的欄位 {'、'.join(extra)}")
+        if e.get("status") not in STATUSES:
+            errors.append(f"{where}：status 只能是 {'/'.join(sorted(STATUSES))}（恢復開放就拿掉這一筆）")
+        if e.get("src") not in sources:
+            errors.append(f"{where}：來源 {e.get('src')} 沒有定義")
+        if not (e.get("note") or "").strip():
+            errors.append(f"{where}：要有原因")
+        if "until" in e:
+            try:
+                date.fromisoformat(e["until"] or "")
+            except (TypeError, ValueError):
+                errors.append(f"{where}：預計恢復日期要是 YYYY-MM-DD")
+        if "at" in e:
+            check_date(errors, where, [e["at"]], 0)
+    return errors
+
+
 def apply(research, places, keys, city=None, osm_parks=None):
     """把查證結果寫進 places（就地修改，新公園加在最後），回傳要併進 seed 的來源"""
     new, park_errors = park_places(research, osm_parks, places, keys, city)
     errors = (validate_base(research) + park_errors + validate_places(research, places + new, keys)
-              + validate_parking(research, places + new))
+              + validate_parking(research, places + new) + validate_status(research, places + new))
     if errors:
         raise ResearchError("research.json 有錯：\n  " + "\n  ".join(errors))
     places.extend(new)
@@ -233,7 +269,10 @@ def apply(research, places, keys, city=None, osm_parks=None):
     for pid, e in (research.get("parking") or {}).items():
         by_id[pid]["parking"] = {"type": e["type"], "fee": e["fee"], "spaces": e.get("spaces"),
                                  "src": e["src"], "note": e["note"].strip(), "at": e.get("at") or at}
+    for pid, e in (research.get("status") or {}).items():
+        by_id[pid].update(status=e["status"], status_until=e.get("until"), status_note=e["note"].strip(),
+                          status_src=e["src"], status_at=e.get("at") or at)
     used = {e[1] for attrs in (research.get("places") or {}).values() for e in attrs.values()}
-    used |= {e["src"] for e in (research.get("parking") or {}).values()}
+    used |= {e["src"] for section in ("parking", "status") for e in (research.get(section) or {}).values()}
     used |= {e[0] for section in ("parks", "aka") for e in (research.get(section) or {}).values()}
     return {k: s for k, s in research["sources"].items() if k in used}
