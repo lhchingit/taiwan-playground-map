@@ -2,7 +2,8 @@
 //   pnpm seed                       全部縣市
 //   pnpm seed --city hsq            只匯入新竹縣
 //   pnpm seed --dry-run             試跑：做完全部步驟後回滾，只印出會改變什麼
-//   pnpm seed --prune               也刪除資料庫有、places.json 沒有的場地（有使用者回報資料的拒絕刪除）
+//   pnpm seed --prune               也刪除資料庫有、places.json 沒有的場地（有使用者回報資料的拒絕刪除），
+//                                   以及不在任何縣市種子檔、也沒有被引用的來源
 // 預設只連本機 Supabase；連其他資料庫要設 DATABASE_URL 並加上 --allow-remote。
 // 匯入不會改上線狀態，上線／下線用 pnpm city。
 import { connect, isLocalDatabase, parseSeedArgs, resolveDatabaseUrl } from './seed/cli';
@@ -50,6 +51,16 @@ function print(code: string, s: SeedSummary) {
       `注意：${s.pruneBlocked.join(', ')} 不在 places.json，但有使用者回報資料，沒有刪除；請人工處理。`,
     );
   }
+  if (s.prunedSources.length > 0) {
+    console.log(
+      `${s.dryRun ? '會刪除' : '已刪除'} ${s.prunedSources.length} 筆沒有用到的來源：${s.prunedSources.join(', ')}`,
+    );
+  }
+  if (s.orphanSources.length > 0) {
+    console.warn(
+      `注意：資料庫有 ${s.orphanSources.length} 筆來源沒有用到，未刪除：${s.orphanSources.join(', ')}（加上 --prune 才會刪除）`,
+    );
+  }
   if (s.naming) {
     console.log(`待命名（會員命名）：${s.naming.open} 處`);
     if (s.naming.kept.length > 0) {
@@ -84,12 +95,15 @@ async function main() {
     all.filter(([, s]) => s.places.length > 0).map(([code]) => code),
   );
 
+  // 只匯入一個縣市時，別的縣市的來源也要保留
+  const keepSources = all.flatMap(([, s]) => Object.keys(s.sources));
   const db = connect(url);
   try {
     for (const [code, seed] of targets) {
       const summary = await runSeed(db, seed, osm, {
         dryRun: args.dryRun,
         prune: args.prune,
+        keepSources,
         naming: loadNamingCandidates(code),
         city: code,
       });

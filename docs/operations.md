@@ -210,6 +210,8 @@ GitHub repo → **Settings → Environments → New environment**，名稱 `prod
 
 **場地從種子資料拿掉時**（例如人工確認已廢除、待實地確認）：`seed` 預設只會警告「資料庫有、places.json 沒有」，不會刪除。確認要刪的話，在 Run workflow 勾選 **prune**：試跑會先列出會刪除的場地，匯入時才真的刪除。有使用者回報資料的場地不會被刪，會列出來交給人工處理。
 
+**來源從種子資料拿掉時**（例如網站頁面已經拿掉、改用新頁面）：同樣只會警告「資料庫有 N 筆來源沒有用到」。勾選 **prune** 會一起刪除不在任何縣市種子檔、也沒有被任何場地資料引用的來源；`user`（會員回報）一律保留。
+
 ## 政府資料更新（新竹市）
 
 `.github/workflows/hccg-update.yml` 每季（1、4、7、10 月 1 日）執行 `scripts/check_hccg_update.py --meta-only`。

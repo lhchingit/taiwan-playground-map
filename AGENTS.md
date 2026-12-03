@@ -328,6 +328,7 @@ pnpm docker:up                 # 用目前的程式建置並啟動網站 http://
 - **網址：** `http://localhost:3000/<slug>`，slug 見第 3 節。命名頁是 `/<slug>/naming`。
 - **登入：** 本機的登入信寄到 Mailpit：http://localhost:54324。
 - **確認完：** 如果不想讓縣市留在上線狀態，執行 `pnpm city unlaunch <代碼>`。
+- **拿掉場地或來源後：** `pnpm seed` 會列出資料庫裡多出來的場地，以及不在任何縣市種子檔、也沒有被引用的來源；加上 `--prune` 才會刪除（正式環境先加 `--dry-run` 確認清單）。
 - **正式環境的上線**由人在 GitHub Actions 操作，見 `docs/operations.md`。
 
 <!-- BEGIN:nextjs-agent-rules -->
