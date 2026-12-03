@@ -1,7 +1,7 @@
 {
  "source": "OpenStreetMap（Overpass API）",
  "license": "© OpenStreetMap contributors，ODbL",
- "fetched": "2026-11-28",
+ "fetched": "2026-12-02",
  "note": "research.json 的 parks 列出的公園：名稱、範圍中心點、所在鄉鎮市",
  "parks": {
   "r11329253": {
@@ -277,6 +277,18 @@
     {
      "level": 7,
      "name": "三峽區"
+    }
+   ]
+  },
+  "w1576938944": {
+   "name": "公司田溪水岸公園",
+   "leisure": "park",
+   "lat": 25.1871354,
+   "lng": 121.4339082,
+   "districts": [
+    {
+     "level": 7,
+     "name": "淡水區"
     }
    ]
   },

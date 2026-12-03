@@ -338,11 +338,6 @@
    "url": "https://www.ntparks.tw/view-107-23-248.html",
    "kind": "article"
   },
-  "ntparks-107-24-221": {
-   "label": "政府網站：新北市政府 來新北玩公園 汐止區白雲公園（民國107年完成）",
-   "url": "https://www.ntparks.tw/view-107-24-221.html",
-   "kind": "article"
-  },
   "ntparks-107-30-220": {
    "label": "政府網站：新北市政府 來新北玩公園 板橋區富貴綠地公園（民國107年完成）",
    "url": "https://www.ntparks.tw/view-107-30-220.html",
@@ -566,11 +561,6 @@
   "ntparks-110-09-231": {
    "label": "政府網站：新北市政府 來新北玩公園 新店區中興公園（民國110年完成）",
    "url": "https://www.ntparks.tw/view-110-09-231.html",
-   "kind": "article"
-  },
-  "ntparks-110-12-241": {
-   "label": "政府網站：新北市政府 來新北玩公園 三重區慈愛公園（民國110年完成）",
-   "url": "https://www.ntparks.tw/view-110-12-241.html",
    "kind": "article"
   },
   "ntparks-110-13-241": {
@@ -856,6 +846,51 @@
   "ntparks-115-15-244": {
    "label": "政府網站：新北市政府 來新北玩公園 林口區一品公園（民國115年7月15日完成）",
    "url": "https://www.ntparks.tw/view-115-15-244.html",
+   "kind": "article"
+  },
+  "ntparks-108-08-208": {
+   "label": "政府網站：新北市政府 來新北玩公園 金山區櫻花公園（民國108年完成）",
+   "url": "https://www.ntparks.tw/view-108-08-208.html",
+   "kind": "article"
+  },
+  "ntparks-108-10-241": {
+   "label": "政府網站：新北市政府 來新北玩公園 三重區同安35公園（民國91年完成）",
+   "url": "https://www.ntparks.tw/view-108-10-241.html",
+   "kind": "article"
+  },
+  "ntparks-113-15-241": {
+   "label": "政府網站：新北市政府 來新北玩公園 三重區同安36公園（民國113年9月完成）",
+   "url": "https://www.ntparks.tw/view-113-15-241.html",
+   "kind": "article"
+  },
+  "ntparks-115-02-220": {
+   "label": "政府網站：新北市政府 來新北玩公園 板橋區玫瑰公園(第二期)（民國115年1月完成）",
+   "url": "https://www.ntparks.tw/view-115-02-220.html",
+   "kind": "article"
+  },
+  "ntparks-115-16-244": {
+   "label": "政府網站：新北市政府 來新北玩公園 林口區婦幼公園(第一期)（民國115年9月完成）",
+   "url": "https://www.ntparks.tw/view-115-16-244.html",
+   "kind": "article"
+  },
+  "ntparks-115-19-251": {
+   "label": "政府網站：新北市政府 來新北玩公園 淡水區公司田溪水岸公園（民國115年10月完成）",
+   "url": "https://www.ntparks.tw/view-115-19-251.html",
+   "kind": "article"
+  },
+  "ntparks-115-23-241": {
+   "label": "政府網站：新北市政府 來新北玩公園 三重區慈愛公園（民國115年10月完成）",
+   "url": "https://www.ntparks.tw/view-115-23-241.html",
+   "kind": "article"
+  },
+  "ntparks-115-25-221": {
+   "label": "政府網站：新北市政府 來新北玩公園 汐止區白雲公園（民國115年10月完成）",
+   "url": "https://www.ntparks.tw/view-115-25-221.html",
+   "kind": "article"
+  },
+  "ntparks-115-26-220": {
+   "label": "政府網站：新北市政府 來新北玩公園 板橋區國光公園(第二期)（民國115年11月完成）",
+   "url": "https://www.ntparks.tw/view-115-26-220.html",
    "kind": "article"
   }
  },
@@ -7653,12 +7688,12 @@
     }
    },
    "parking": {
-    "type": "u",
+    "type": "lot",
     "fee": "u",
-    "spaces": null,
-    "src": null,
-    "note": null,
-    "at": null
+    "spaces": 146,
+    "src": "ntparks-108-08-208",
+    "note": "市府公園網站介紹公園規劃了 146 格小型車停車場",
+    "at": "2026-12-02"
    },
    "source_coords": "OpenStreetMap n10869736576（leisure=playground）",
    "official_ref": [
@@ -18126,13 +18161,13 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示的遊戲場。市府公園網站稱為「同安35公園」。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-108-10-241",
+     "note": "市府公園網站的遊具設施列有磨石子溜滑梯",
+     "at": "2026-12-02"
     },
     "swing": {
      "v": "u",
@@ -18177,10 +18212,10 @@
      "at": null
     },
     "climbing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-108-10-241",
+     "note": "市府公園網站的遊具設施列有旋轉爬塔",
+     "at": "2026-12-02"
     },
     "climbing_wall": {
      "v": "u",
@@ -18243,10 +18278,10 @@
      "at": null
     },
     "trampoline": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-108-10-241",
+     "note": "市府公園網站的遊具設施列有彈跳床",
+     "at": "2026-12-02"
     },
     "pushbike": {
      "v": "u",
@@ -18351,10 +18386,10 @@
      "at": null
     },
     "inclusive": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-108-10-241",
+     "note": "市府公園網站介紹民國109年增設了共融遊具",
+     "at": "2026-12-02"
     }
    },
    "parking": {
@@ -22141,13 +22176,13 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場。遊具與設施還沒有資料，歡迎回報。地址來自新北市公園資料。",
+   "summary": "OpenStreetMap 標示的遊戲場。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。地址來自新北市公園資料。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-16-244",
+     "note": "市府公園網站介紹無尾熊主題遊具有滑梯",
+     "at": "2026-12-02"
     },
     "swing": {
      "v": "u",
@@ -22192,10 +22227,10 @@
      "at": null
     },
     "climbing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-16-244",
+     "note": "市府公園網站介紹無尾熊主題遊具有高塔和攀爬設施",
+     "at": "2026-12-02"
     },
     "climbing_wall": {
      "v": "u",
@@ -22366,10 +22401,10 @@
      "at": null
     },
     "inclusive": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-16-244",
+     "note": "市府公園網站介紹設有無障礙滑梯，身心障礙兒童也能一起玩",
+     "at": "2026-12-02"
     }
    },
    "parking": {
@@ -23746,13 +23781,13 @@
    "hours": null,
    "surface": null,
    "status": "open",
-   "summary": "OpenStreetMap 標示的遊戲場。遊具與設施還沒有資料，歡迎回報。",
+   "summary": "OpenStreetMap 標示的遊戲場。市府公園網站稱為「同安36公園」。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
    "attrs": {
     "slide": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-113-15-241",
+     "note": "市府公園網站介紹有蘋果造型的遊戲平台，可以從溜滑梯滑下來",
+     "at": "2026-12-02"
     },
     "swing": {
      "v": "u",
@@ -23767,10 +23802,10 @@
      "at": null
     },
     "nest_swing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-113-15-241",
+     "note": "市府公園網站的遊具設施列有鳥巢鞦韆",
+     "at": "2026-12-02"
     },
     "zipline": {
      "v": "u",
@@ -23971,10 +24006,10 @@
      "at": null
     },
     "inclusive": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-113-15-241",
+     "note": "市府公園網站介紹有可以兩三個孩子一起玩的毛毛蟲造型共融鞦韆",
+     "at": "2026-12-02"
     }
    },
    "parking": {
@@ -32561,6 +32596,273 @@
    "city": "nwt"
   },
   {
+   "id": "nwt-osm-w1576938944",
+   "name": "公司田溪水岸公園",
+   "district": "淡水區",
+   "address": null,
+   "lat": 25.1871354,
+   "lng": 121.4339082,
+   "size": null,
+   "stay": null,
+   "stay_src": null,
+   "age_min": null,
+   "age_max": null,
+   "fee": null,
+   "indoor": false,
+   "hours": null,
+   "surface": null,
+   "status": "open",
+   "summary": "OpenStreetMap 標示的公園，新聞或網路文章寫明裡面有兒童遊戲場：市府公園網站有這處的介紹頁。部分遊具資料來自網路文章或新聞，現場可能已經不同，歡迎回報。",
+   "attrs": {
+    "slide": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有磨石子溜滑梯，另有雙道磨石子溜滑梯",
+     "at": "2026-12-02"
+    },
+    "swing": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有鞦韆",
+     "at": "2026-12-02"
+    },
+    "baby_swing": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "nest_swing": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "zipline": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "seesaw": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "spring_rider": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "spinner": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有旋轉盤",
+     "at": "2026-12-02"
+    },
+    "climbing": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站介紹有原木攀爬塔",
+     "at": "2026-12-02"
+    },
+    "climbing_wall": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "rope_net": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有攀爬網，另有繩網隧道",
+     "at": "2026-12-02"
+    },
+    "balance": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "suspension_bridge": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "tunnel": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有鑽籠通道",
+     "at": "2026-12-02"
+    },
+    "tree_house": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "sandpit": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "sand_table": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "water_play": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "water_pump": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "trampoline": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站的遊具設施列有彈跳床",
+     "at": "2026-12-02"
+    },
+    "pushbike": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "open_lawn": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "ball_court": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "skatepark": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "bars": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "music": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "chalk_wall": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "toddler_zone": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站介紹有給學步期幼童的學步區",
+     "at": "2026-12-02"
+    },
+    "toilet": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "handwash": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "footwash": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "shade": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站介紹各活動區有遮陽頂棚和遮陽帆布",
+     "at": "2026-12-02"
+    },
+    "transit": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "stroller": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "nursing": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "lighting": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "food": {
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
+    },
+    "inclusive": {
+     "v": "y",
+     "src": "ntparks-115-19-251",
+     "note": "市府公園網站介紹有共融式鞦韆",
+     "at": "2026-12-02"
+    }
+   },
+   "parking": {
+    "type": "u",
+    "fee": "u",
+    "spaces": null,
+    "src": null,
+    "note": null,
+    "at": null
+   },
+   "source_coords": "OpenStreetMap w1576938944（leisure=park 範圍中心）",
+   "listing_src": "ntparks-115-19-251",
+   "listing_at": "2026-12-02",
+   "official_ref": [
+    {
+     "osm": "w1576938944"
+    }
+   ],
+   "area_ha": null,
+   "city": "nwt"
+  },
+  {
    "id": "nwt-osm-w193048630",
    "name": "交通公園",
    "district": "新店區",
@@ -36052,9 +36354,9 @@
    "attrs": {
     "slide": {
      "v": "y",
-     "src": "ntparks-110-12-241",
-     "note": "市府公園網站的遊具設施列有隧道滑梯",
-     "at": "2026-10-25"
+     "src": "ntparks-115-23-241",
+     "note": "市府公園網站介紹海洋主題遊戲場（民國115年翻新）有溜滑梯",
+     "at": "2026-12-02"
     },
     "swing": {
      "v": "u",
@@ -36087,10 +36389,10 @@
      "at": null
     },
     "spring_rider": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-23-241",
+     "note": "市府公園網站的遊具設施列有搖搖樂",
+     "at": "2026-12-02"
     },
     "spinner": {
      "v": "u",
@@ -36100,9 +36402,9 @@
     },
     "climbing": {
      "v": "y",
-     "src": "ntparks-110-12-241",
-     "note": "市府公園網站的遊具設施列有攀爬架以及蝴蝶泡泡等主題遊戲版",
-     "at": "2026-10-25"
+     "src": "ntparks-115-23-241",
+     "note": "市府公園網站的遊具設施列有攀爬設施",
+     "at": "2026-12-02"
     },
     "climbing_wall": {
      "v": "u",
@@ -36117,10 +36419,10 @@
      "at": null
     },
     "balance": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-23-241",
+     "note": "市府公園網站的遊具設施列有獨木橋",
+     "at": "2026-12-02"
     },
     "suspension_bridge": {
      "v": "u",
@@ -36288,8 +36590,8 @@
     "at": null
    },
    "source_coords": "OpenStreetMap w215554740（leisure=park 範圍中心）",
-   "listing_src": "ntparks-110-12-241",
-   "listing_at": "2026-10-25",
+   "listing_src": "ntparks-115-23-241",
+   "listing_at": "2026-12-02",
    "official_ref": [
     {
      "osm": "w215554740"
@@ -38994,10 +39296,10 @@
      "at": "2026-10-25"
     },
     "swing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-26-220",
+     "note": "市府公園網站第二期介紹有皮帶式鞦韆",
+     "at": "2026-12-02"
     },
     "baby_swing": {
      "v": "u",
@@ -39036,10 +39338,10 @@
      "at": null
     },
     "climbing": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-26-220",
+     "note": "市府公園網站第二期介紹組合遊具有多種攀爬設施",
+     "at": "2026-12-02"
     },
     "climbing_wall": {
      "v": "u",
@@ -39048,10 +39350,10 @@
      "at": null
     },
     "rope_net": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-26-220",
+     "note": "市府公園網站第二期介紹有特色攀爬網",
+     "at": "2026-12-02"
     },
     "balance": {
      "v": "u",
@@ -39174,10 +39476,10 @@
      "at": null
     },
     "shade": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-26-220",
+     "note": "市府公園網站第二期介紹組合遊具搭配造型遮陽設施",
+     "at": "2026-12-02"
     },
     "transit": {
      "v": "u",
@@ -39198,10 +39500,10 @@
      "at": null
     },
     "lighting": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-26-220",
+     "note": "市府公園網站第二期介紹增設了景觀燈，改善夜間照明",
+     "at": "2026-12-02"
     },
     "food": {
      "v": "u",
@@ -41001,10 +41303,10 @@
      "at": null
     },
     "bars": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-02-220",
+     "note": "市府公園網站第二期的遊具設施列有含單槓的實木組合遊具",
+     "at": "2026-12-02"
     },
     "music": {
      "v": "u",
@@ -51538,15 +51840,15 @@
    "attrs": {
     "slide": {
      "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有造型滑梯",
-     "at": "2026-10-25"
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹翻新後（民國115年）有九個溜滑梯滑道",
+     "at": "2026-12-02"
     },
     "swing": {
      "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有座椅型鞦韆及鳥巢型鞦韆",
-     "at": "2026-10-25"
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹有六人環形鞦韆",
+     "at": "2026-12-02"
     },
     "baby_swing": {
      "v": "u",
@@ -51555,10 +51857,10 @@
      "at": null
     },
     "nest_swing": {
-     "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有座椅型鞦韆及鳥巢型鞦韆",
-     "at": "2026-10-25"
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
     },
     "zipline": {
      "v": "u",
@@ -51567,10 +51869,10 @@
      "at": null
     },
     "seesaw": {
-     "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有翹翹板",
-     "at": "2026-10-25"
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
     },
     "spring_rider": {
      "v": "u",
@@ -51586,9 +51888,9 @@
     },
     "climbing": {
      "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有攀爬設施",
-     "at": "2026-10-25"
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹大型攀爬網可以直爬橫爬",
+     "at": "2026-12-02"
     },
     "climbing_wall": {
      "v": "u",
@@ -51597,16 +51899,16 @@
      "at": null
     },
     "rope_net": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站的遊具設施列有大型放射狀攀爬網",
+     "at": "2026-12-02"
     },
     "balance": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹攀爬網結合平衡木",
+     "at": "2026-12-02"
     },
     "suspension_bridge": {
      "v": "u",
@@ -51628,9 +51930,9 @@
     },
     "sandpit": {
      "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的遊具設施列有沙坑",
-     "at": "2026-10-25"
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹有沙坑區",
+     "at": "2026-12-02"
     },
     "sand_table": {
      "v": "u",
@@ -51639,10 +51941,10 @@
      "at": null
     },
     "water_play": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹有玩沙沖水和河流意象的水道設施",
+     "at": "2026-12-02"
     },
     "water_pump": {
      "v": "u",
@@ -51651,10 +51953,10 @@
      "at": null
     },
     "trampoline": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站介紹溜滑梯區內有彈跳床",
+     "at": "2026-12-02"
     },
     "pushbike": {
      "v": "u",
@@ -51681,10 +51983,10 @@
      "at": null
     },
     "bars": {
-     "v": "u",
-     "src": null,
-     "note": null,
-     "at": null
+     "v": "y",
+     "src": "ntparks-115-25-221",
+     "note": "市府公園網站的體健設施列有 Monkey bar",
+     "at": "2026-12-02"
     },
     "music": {
      "v": "u",
@@ -51705,10 +52007,10 @@
      "at": null
     },
     "toilet": {
-     "v": "y",
-     "src": "ntparks-107-24-221",
-     "note": "市府公園網站的周邊公共設施有廁所",
-     "at": "2026-10-25"
+     "v": "u",
+     "src": null,
+     "note": null,
+     "at": null
     },
     "handwash": {
      "v": "u",
@@ -51774,8 +52076,8 @@
     "at": null
    },
    "source_coords": "OpenStreetMap w639891319（leisure=park 範圍中心）",
-   "listing_src": "ntparks-107-24-221",
-   "listing_at": "2026-10-25",
+   "listing_src": "ntparks-115-25-221",
+   "listing_at": "2026-12-02",
    "official_ref": [
     {
      "osm": "w639891319"
