@@ -10,7 +10,7 @@ export interface SeedArgs {
   city: string | null;
   /** 試跑：在交易裡做完全部步驟後回滾，不寫入 */
   dryRun: boolean;
-  /** 刪除資料庫有、places.json 沒有的場地 */
+  /** 刪除資料庫有、places.json 沒有的場地，以及沒有用到的來源 */
   prune: boolean;
   allowRemote: boolean;
 }

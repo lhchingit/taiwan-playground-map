@@ -20,8 +20,13 @@ class DryRunRollback extends Error {
 export interface SeedOptions {
   /** 在交易裡做完全部步驟，最後回滾，不寫入 */
   dryRun?: boolean;
-  /** 刪除資料庫有、places.json 沒有的場地（有使用者回報資料的拒絕刪除） */
+  /** 刪除資料庫有、places.json 沒有的場地（有使用者回報資料的拒絕刪除），以及沒有用到的來源 */
   prune?: boolean;
+  /**
+   * 全部縣市種子檔的來源 id：只匯入一個縣市時，別的縣市的來源也不能刪。
+   * 沒給就用這次匯入的種子檔。
+   */
+  keepSources?: readonly string[];
   /** 會員命名的待命名清單（scripts/seed/naming.ts）；沒給就不動 naming_candidates */
   naming?: readonly NamingCandidate[];
   /**
@@ -48,6 +53,10 @@ export interface SeedSummary {
   pruned: string[];
   /** --prune 時因為有使用者回報資料而拒絕刪除的場地（要人工處理） */
   pruneBlocked: string[];
+  /** 不在任何縣市的種子檔、也沒有被引用的來源（沒加 --prune 時只列出） */
+  orphanSources: string[];
+  /** --prune 刪除的來源 */
+  prunedSources: string[];
   /** 待命名清單：還沒決定的筆數；清單已經沒有、但有人投過票所以保留的 */
   naming: { open: number; kept: string[] } | null;
 }
@@ -251,6 +260,26 @@ export async function runSeed(
     changes.places_pruned =
       pruned.length > 0 ? (await sql`DELETE FROM places WHERE id = ANY(${pruned})`).count : 0;
 
+    // 6.55 沒有用到的來源：不在任何縣市的種子檔、也沒有被引用（--prune 才刪除；排在刪除場地之後，
+    // 被刪掉的場地原本用的來源同一次就能清掉）。'user' 是會員回報，一律保留。
+    const keep = [...(options.keepSources ?? rows.sources.map((s) => s.id)), USER_SOURCE];
+    const orphanSources = (
+      await sql<{ id: string }[]>`
+      SELECT s.id FROM sources s
+      WHERE NOT (s.id = ANY(${keep}))
+        AND NOT EXISTS (SELECT 1 FROM place_attributes a WHERE a.source_id = s.id)
+        AND NOT EXISTS (SELECT 1 FROM place_parking pp WHERE pp.source_id = s.id)
+        AND NOT EXISTS (SELECT 1 FROM places p
+                        WHERE s.id IN (p.hours_source, p.surface_source, p.status_source,
+                                       p.listing_source, p.fee_source, p.age_source))
+      ORDER BY s.id`
+    ).map((r) => r.id);
+    const prunedSources = options.prune ? orphanSources : [];
+    changes.sources_pruned =
+      prunedSources.length > 0
+        ? (await sql`DELETE FROM sources WHERE id = ANY(${prunedSources})`).count
+        : 0;
+
     // 6.6 待命名清單（decisions D23）：新的加入；還沒決定的更新座標與提示；已經決定的不動
     let naming: SeedSummary['naming'] = null;
     if (options.naming) {
@@ -330,6 +359,8 @@ export async function runSeed(
       orphanPlaces: orphanRows.map((o) => o.id).filter((id) => !pruned.includes(id)),
       pruned,
       pruneBlocked,
+      orphanSources: orphanSources.filter((id) => !prunedSources.includes(id)),
+      prunedSources,
       naming,
     };
     // 試跑：丟出特殊錯誤讓交易回滾，摘要照樣回傳

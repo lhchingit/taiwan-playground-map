@@ -6,12 +6,16 @@ import type { SeedFile } from '@/types/place';
 import fixture from '../fixtures/seed-test.json';
 import { dropTestCity, ensureTestCity } from './test-city';
 import { cityStatus, launchCity, unlaunchCity } from '../../scripts/seed/city';
+import { loadAllSeeds } from '../../scripts/seed/files';
 import { runSeed } from '../../scripts/seed/run';
 import { toSeedRows } from '../../scripts/seed/transform';
 import { adminSql } from './helpers';
 
 const sql = adminSql();
 afterAll(() => sql.end());
+
+// 跟 pnpm seed 一樣：全部縣市種子檔的來源都要保留（測試只匯入新竹市）
+const keepSources = loadAllSeeds().flatMap(([, s]) => Object.keys(s.sources));
 
 /** 各表內容的雜湊，用來確認試跑後什麼都沒變 */
 async function fingerprint() {
@@ -142,7 +146,7 @@ describe('pnpm seed --prune（從種子資料拿掉的場地）', () => {
     await sql`INSERT INTO place_attributes (place_id, key, value, source_id, verified_at)
               VALUES (${target.id}, 'skatepark', 'y', 'user', '2026-10-11')
               ON CONFLICT (place_id, key) DO UPDATE SET source_id = 'user'`;
-    const s = await runSeed(sql, without, {}, { prune: true });
+    const s = await runSeed(sql, without, {}, { prune: true, keepSources });
     expect(s.pruned).toEqual([]);
     expect(s.pruneBlocked).toEqual([target.id]);
     expect(await sql`SELECT 1 FROM places WHERE id = ${target.id}`).toHaveLength(1);
@@ -150,10 +154,62 @@ describe('pnpm seed --prune（從種子資料拿掉的場地）', () => {
   });
 
   it('--prune：刪除場地，屬性與停車一起刪', async () => {
-    const s = await runSeed(sql, without, {}, { prune: true });
+    const s = await runSeed(sql, without, {}, { prune: true, keepSources });
     expect(s.pruned).toEqual([target.id]);
     expect(s.changes.places_pruned).toBe(1);
     expect(await sql`SELECT 1 FROM places WHERE id = ${target.id}`).toHaveLength(0);
     expect(await sql`SELECT 1 FROM place_parking WHERE place_id = ${target.id}`).toHaveLength(0);
+  });
+});
+
+describe('pnpm seed --prune（沒有用到的來源）', () => {
+  const seed = JSON.parse(readFileSync('data/seed/hsc/places.json', 'utf8')) as SeedFile;
+  const ORPHAN = 'test-orphan-source';
+  const LISTED = 'test-listed-source';
+  const PLACE = 'test-prune-source-place';
+
+  beforeAll(async () => {
+    await ensureTestCity(sql);
+    await sql`INSERT INTO sources (id, label, kind) VALUES
+                (${ORPHAN}, '沒有用到的來源（測試）', 'article'),
+                (${LISTED}, '被場地引用的來源（測試）', 'article')`;
+    // 不在種子資料的測試場地（test- 開頭，--prune 不刪），用 listing_source 引用來源
+    await sql`INSERT INTO places (id, name, city, geom, listing_source)
+              VALUES (${PLACE}, '測試場地', 'tst', ST_SetSRID(ST_MakePoint(120.88, 24.69), 4326), ${LISTED})`;
+  });
+
+  afterAll(async () => {
+    await sql`DELETE FROM places WHERE id = ${PLACE}`;
+    await sql`DELETE FROM sources WHERE id IN (${ORPHAN}, ${LISTED})`;
+    await dropTestCity(sql);
+  });
+
+  it('沒加 --prune 只列出、不刪除', async () => {
+    const s = await runSeed(sql, seed, {}, { keepSources });
+    expect(s.orphanSources).toEqual([ORPHAN]);
+    expect(s.prunedSources).toEqual([]);
+    expect(await sql`SELECT 1 FROM sources WHERE id = ${ORPHAN}`).toHaveLength(1);
+  });
+
+  it('--dry-run --prune：列出會刪除的來源，資料完全不變', async () => {
+    const before = await fingerprint();
+    const s = await runSeed(sql, seed, {}, { dryRun: true, prune: true, keepSources });
+    expect(s.prunedSources).toEqual([ORPHAN]);
+    expect(await fingerprint()).toEqual(before);
+  });
+
+  it('--prune：只刪沒有用到的；會員回報、別的縣市種子檔的、被場地引用的都保留', async () => {
+    const s = await runSeed(sql, seed, {}, { prune: true, keepSources });
+    expect(s.prunedSources).toEqual([ORPHAN]);
+    expect(s.changes.sources_pruned).toBe(1);
+    expect(await sql`SELECT 1 FROM sources WHERE id = ${ORPHAN}`).toHaveLength(0);
+    expect(await sql`SELECT 1 FROM sources WHERE id = ${LISTED}`).toHaveLength(1);
+    // 別的縣市種子檔裡、沒有被引用的來源（例如新北市的公園清單）
+    expect(keepSources).toContain('ntpc');
+    expect(await sql`SELECT 1 FROM sources WHERE id = 'ntpc'`).toHaveLength(1);
+    // 再跑一次沒有變動
+    const again = await runSeed(sql, seed, {}, { prune: true, keepSources });
+    expect(again.prunedSources).toEqual([]);
+    expect(again.changes.sources_pruned).toBe(0);
   });
 });
